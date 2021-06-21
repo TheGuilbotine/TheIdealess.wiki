@@ -16,6 +16,7 @@
 - remove task
 - display task within list
 - combine lists
+- share list with others(BONUS)
 
 ## Summary
 - show tasks complete vs incomplete
@@ -26,6 +27,7 @@
 - find list
 - find task
 - find by due date/importance(BONUS?)
+- other logged in users(BONUS)
 
 ## Subtasks(BONUS)
 - add extra pointers to Tasks
