@@ -1,7 +1,8 @@
 # Welcome to the WhatNext wiki !
 A clone of Remember the Milk except with a theme of travel.
 ##  Technologies
-
+List of technologies used in this project
+[Technologies](https://github.com/TheGuilbotine/TheIdealess/wiki/Technologies)
 
 ## MVP Features
 List of minimal viable product features
