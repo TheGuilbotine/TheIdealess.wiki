@@ -1,6 +1,9 @@
 # User Stories of Each feature
+Question and acceptance for each
+
 ## Tasks
 - need to create
+As a logged in user, I want to create a new task, so that I can be reminded to do it.
 - need to delete
 - marked complete
 - set due date
