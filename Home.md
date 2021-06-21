@@ -9,21 +9,12 @@ Sequelize
 PostgreSQL
 
 ## MVP Features
+List of minimal viable product features
+[Minimal Viable Products](https://github.com/TheGuilbotine/TheIdealess/wiki/Minimal-Viable-Project)
 
-Tasks
-- 
-Lists
-List Summaries
-Search
-Autocomplete
-
-MVP Feature List
-List of features needed for the minimum viable product, MVP
-Link: mvp-feature-list
-
-User Stories
+## User Stories
 List of user stories for each feature and their respective acceptance criteria
-Link: user-stories
+
 
 Database Schema
 Schema of the PostgresQL database
