@@ -1,12 +1,7 @@
 # Welcome to the WhatNext wiki !
 A clone of Remember the Milk except with a theme of travel.
-Technologies
-JavaScript
-CSS
-HTML in Pug
-Express
-Sequelize
-PostgreSQL
+##  Technologies
+
 
 ## MVP Features
 List of minimal viable product features
@@ -14,7 +9,7 @@ List of minimal viable product features
 
 ## User Stories
 List of user stories for each feature and their respective acceptance criteria
-
+[User Stories](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories)
 
 Database Schema
 Schema of the PostgresQL database
