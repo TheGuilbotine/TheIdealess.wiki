@@ -1,39 +1,38 @@
-## Tasks
-- need to create
-- need to delete
-- marked complete
-- set due date
-- add to list 
-- switch lists
-- add subtasks(BONUS)
-- Add comment to task
+## Create User and Guest Demo Login
+1. Users can signup, signin, logout.
+2. Use the demo to try the site. (Demo has limited features)
+
+## Account
+1. View their user profile, lists, and subtasks.
+
+## Next Tasks?
+1. Add, edit - marked complete, and delete tasks.
+2. Set a due date.
+3. Add to different List.
+4. Add comment to task.
 
 ## Lists
-- add task to list
-- create list
-- edit
-- delete
-- remove task
-- display task within list
-- combine lists
-- share list with others(BONUS)
+1. Create, edit, delete lists.
+2. Add and order tasks.
+3. View all tasks in list. 
+4. Add tags.
 
 ## Summary
-- show tasks complete vs incomplete
-- today vs week
-- counter for tasks complete
+1. View summary lists based on criteria: Today, Tomorrow, Complete, Incomplete.
 
 ## Search
-- find list
-- find task
-- find by due date/importance(BONUS?)
-- other logged in users(BONUS)
+1. Find list based on tags: name, country, city, duration, time of year, importance, and users.
 
-## Subtasks(BONUS)
-- add extra pointers to Tasks
-- 
+## BONUS
 
-## Autocomplete(BONUS)
-- based off history
-- adds due date
-- adds specifics
+### Subtasks
+1. Add subtasks to each tasks
+
+### Autocomplete
+1. Add Due Date based on history, specifics.
+
+### Reward Points
+1. Give percentage points and discounts on hotels and flights based on activity.
+
+### Tasks
+1. Calculate number of tasks completed in the dashboard.
