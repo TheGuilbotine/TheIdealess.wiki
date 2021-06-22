@@ -2,40 +2,40 @@
 
 As a new user, I want to be able to create an account to have full access to all the features of *WhatsNext*.
 
-### Questions
-> How long should the user session last?
+### Questions❓ 
+> **How long should the user session last?**
 
-> What information are we collecting from the user?
+> **What information are we collecting from the user?**
 
-> What does the UX like? What does the form look like? How simple is it?
+> **What does the UX like? What does the form look like? How simple is it?**
 
-> Where should the user be redirected after signup?
+> **Where should the user be redirected after signup?**
 
-> What happens if the user has signed up previously? (what makes a user unique?)
+> **What happens if the user has signed up previously? (what makes a user unique?)**
 
-> What are the password requirements?
+> **What are the password requirements?**
 
-> What happens if the user's password isn't strong enough?
+> **What happens if the user's password isn't strong enough?**
 
-> Are we allowing sign up via OAuth?
+> **Are we allowing sign up via OAuth?**
 
-> Do we need a confirmation email?
+> **Do we need a confirmation email?**
 
-> What routes should we use for sign up?
+> **What routes should we use for sign up?**
 
 # Demo User
 
 As a demo user, I want to be able to use a demo login so that I can see if *WhatsNext* fits my needs.  
 > simulate create / edit task / list
 
-### Questions
-> What can a demo user do?
+### Questions❓ 
+> **What can a demo user do?**
 
-> Does a demo user have to sign up?
+> **Does a demo user have to sign up?**
 
-> What is the goal of setting up a demo user feature?
+> **What is the goal of setting up a demo user feature?**
 
-### Acceptance Criteria
+### Acceptance Criteria ✅ 
 > Given the I am a Demo User
 When
 Then
@@ -43,51 +43,50 @@ Then
 # Login
 As a user, I want to be able to create tasks and lists so that I can keep track of things I want to accomplish.
 
-### Questions
-> Will the user enter a username or an email address to login?
+### Questions❓ 
+> **Will the user enter a username or an email address to login?**
 User will login via email and password
 
-> What routes should we use for login?
+> **What routes should we use for login?**
 User will login via /login route
 
-> Where should the user be redirected after login?
+> **Where should the user be redirected after login?**
 User will be redirected to the / homepage
 
-> Will we allow OAuth authentication via a third party?
+> **Will we allow OAuth authentication via a third party?**
 Not yet -- maybe in a future story
 
-> What happens if the user doesn't exist yet?
-Display the message Invalid Login :( please try again.
+> **What happens if the user doesn't exist yet?**
+Display the message Invalid Login 😿  please try again.
 
-> What happens if the user enters the wrong password?
-Display the message Invalid Login :( please try again.
+> **What happens if the user enters the wrong password?**
+Display the message Invalid Login 😿  please try again.
 
-> Should this story include allowing a user to reset their password?
+> **Should this story include allowing a user to reset their password?**
 Not yet -- maybe in a future story
 
-> Should logging in use session-based or use token-based authentication?
+> **Should logging in use session-based or use token-based authentication?**
 We will use token-based auth for now
 
 
-### Acceptance Criteria
-> Given that I'm a logged-out user and
-When I'm on the /login route
+### Acceptance Criteria ✅ 
+> **Given that I'm a logged-out user and when I'm on the /login route**
 Then there will be a login form with an email and password field and a "Login" button to submit the form.
 
-> When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
+> **When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button**
 Then at the top of the form, I will see a red message Invalid Login :( please try again.
 
-> When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
+> **When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button**
 Then at the top of the form, I will see a red message Invalid Login :( please try again.
 
-> When I try to fill out the form with a valid email and password and press press Enter or press the "Login" button
+> **When I try to fill out the form with a valid email and password and press press Enter or press the "Login" button**
 Then I will be redirected to the homepage at the / route
 
-> Given that I am a logged-in user
+> **Given that I am a logged-in user**
 When I refresh the homepage at the / route
 Then I will still be logged in
 
-> Given that I am a logged-out user
+> **Given that I am a logged-out user**
 When I try to navigate to the homepage at the / route
 Then I will be redirected to the /login route
 
@@ -95,39 +94,39 @@ Then I will be redirected to the /login route
 # Logout
 As a logged-in user...
 
-### Questions
-> How do I logout as a logged-in user?
+### Questions❓ 
+> **How do I logout as a logged-in user?**
 
-> Where will the user be redirected after logging out?
+> **Where will the user be redirected after logging out?**
 
-### Acceptance Criteria
-> Given that I am a Logged-in User
+### Acceptance Criteria ✅ 
+> **Given that I am a Logged-in User**
 When
 Then
 
 # Account
 As a logged-in user, ...
 
-### Questions
-> What will be the route for this page?
+### Questions❓ 
+> **What will be the route for this page?**
 
-> Does the user have to be logged in to see this page?
+> **Does the user have to be logged in to see this page?**
 
-> Where will the user access this page?
+> **Where will the user access this page?**
 
-> Will the user have a separate Account page?
+> **Will the user have a separate Account page?**
 
-What will the account page be called?
+> **What will the account page be called?**
 
-> What will the user be able to do on the Account page?
+> **What will the user be able to do on the Account page?**
 
-> Will users be able to change their username?
+> **Will users be able to change their username?**
 
-> Will users be able to change their password here?
+> **Will users be able to change their password here?**
 
-> Will users be able to navigate to their Rewards page from here?
+> **Will users be able to navigate to their Rewards page from here?**
 
-### Acceptance Criteria
+### Acceptance Criteria ✅ 
 Given that I'm a logged-out user:
 When
 Then
@@ -138,16 +137,16 @@ Then
 # Lists
 As a logged-in user...
 
-### Questions
-> How does a user create a list?
+### Questions❓ 
+> **How does a user create a list?**
 
-> What does a list comprise of?
+> **What does a list comprise of?**
 
-> Will the user be able to add existing *reminders* to a list?
+> **Will the user be able to add existing *reminders* to a list?**
 
-> Will the user be able to delete a list?
+> **Will the user be able to delete a list?**
 
-> What if a user creates a *reminder* that is not assigned to a list?
+> **What if a user creates a *reminder* that is not assigned to a list?**
 
 ### Acceptance Criteria
 Given that I'm a logged-in user
@@ -158,7 +157,7 @@ Then
 As a user, I want to be able to look at a summary of my completed/incomplete task so that I can keep track of my existence.
 
 ### Questions
-> How will the list summary be shown?
+> **How will the list summary be shown?**
 
 ### Acceptance Criteria
 Given that I'm a logged-in user
@@ -169,13 +168,13 @@ Given that I'm a logged-in user
 As a user, I want to be able to search for other lists so I cannot be a boring square. 
 
 ### Questions
-> Where will the search be located on the webpage?
+> **Where will the search be located on the webpage?**
 
-> What will be the visual features indicating it is the search bar?
+> **What will be the visual features indicating it is the search bar?**
 
-> What is the purpose of the search bar?
+> **What is the purpose of the search bar?**
 
-### Acceptance Criteria
+### Acceptance Criteria ✅ 
 Given that I'm a logged-in user:
 **When**
 **Then**
@@ -186,32 +185,32 @@ Given that I'm a logged-out user:
 # Tasks
 As a logged-in user...
 
-### Questions
-> What will be the route for this page?
+### Questions❓ 
+> **What will be the route for this page?**
 
-> Can a user view all of their Tasks without them being sorted into individual Lists?
+> **Can a user view all of their Tasks without them being sorted into individual Lists?**
 
-> Will the page refresh when a user adds a new Task?
+> **Will the page refresh when a user adds a new Task?**
 
-> What happens if a user tries to add an empty/blank Task to a list?
+> **What happens if a user tries to add an empty/blank Task to a list?**
 
-> How will the user know what Task they are editing?
+> **How will the user know what Task they are editing?**
 
-> How will a user mark a Task as complete
+> **How will a user mark a Task as complete**
 
-> Will a user be able to add Notes to a Task?
+> **Will a user be able to add Notes to a Task?**
 
-> Can a user assign a Due Date to a Task?
+> **Can a user assign a Due Date to a Task?**
 
-> Can a user edit a Task name?
+> **Can a user edit a Task name?**
 
-> Can a user delete a task Name?
+> **Can a user delete a task Name?**
 
-> Can a user recover a deleted Task?
+> **Can a user recover a deleted Task?**
 
-> Will a user be able to see completed Tasks?
+> **Will a user be able to see completed Tasks?**
 
-> What will happen when a user completes a task?
+> **What will happen when a user completes a task?**
 
 ### Acceptance Criteria
 Given that I'm a logged-in user/
