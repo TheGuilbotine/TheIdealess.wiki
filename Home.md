@@ -12,13 +12,13 @@ List of minimal viable product features
 List of user stories for each feature and their respective acceptance criteria
 [User Stories](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories)
 
-Database Schema
+## Database Schema
 Schema of the PostgresQL database
 [Database Schema](https://github.com/TheGuilbotine/TheIdealess/wiki/DB-Schema)
 
-API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
+## API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 Link: api-documentation
 
-Frontend Routes
+## Frontend Routes
 Routes that return an HTML page that the user can interact with
 Link: frontend-routes
