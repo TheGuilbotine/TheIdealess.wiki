@@ -13,15 +13,15 @@
 
 ## Lists
 1. Create, edit, delete lists.
-2. Add and order tasks.
+2. Add (BONUS order tasks).
 3. View all tasks in list. 
-4. Add tags.
+4. BONUS add tags.
 
 ## Summary
 1. View summary lists based on criteria: Today, Tomorrow, Complete, Incomplete.
 
 ## Search
-1. Find list based on tags: name, country, city, duration, time of year, importance, and users.
+1. ***Change to Not be based on tags*** Find list based on tags: name, country, city, duration, time of year, importance, and users.
 
 ## BONUS
 
