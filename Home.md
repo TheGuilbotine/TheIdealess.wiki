@@ -14,9 +14,8 @@ List of user stories for each feature and their respective acceptance criteria
 
 Database Schema
 Schema of the PostgresQL database
-Link: database-schema
-
-API Documentation
+[DB Schema](https://github.com/TheGuilbotine/TheIdealess/wiki/DB-Schema
+API Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 Link: api-documentation
 
