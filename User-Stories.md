@@ -1,6 +1,4 @@
-# User Creation
-As a demo user, I want to be able to use a demo login so that I can see if *WhatsNext* fits my needs.  
-> simulate create / edit task / list 
+# User Creation 
 
 As a new user, I want to be able to create an account to have full access to all the features of *WhatsNext*.
 
@@ -25,8 +23,24 @@ As a new user, I want to be able to create an account to have full access to all
 
 > What routes should we use for sign up?
 
+# Demo User
 
+As a demo user, I want to be able to use a demo login so that I can see if *WhatsNext* fits my needs.  
+> simulate create / edit task / list
 
+### Questions
+> What can a demo user do?
+
+> Does a demo user have to sign up?
+
+> What is the goal of setting up a demo user feature?
+
+### Acceptance Criteria
+> Given the I am a Demo User
+When
+Then
+
+# Login
 As a user, I want to be able to create tasks and lists so that I can keep track of things I want to accomplish.
 
 ### Questions
@@ -76,27 +90,6 @@ Then I will still be logged in
 > Given that I am a logged-out user
 When I try to navigate to the homepage at the / route
 Then I will be redirected to the /login route
-
-
-As a user, I want to be able to look at a summary of my completed/incomplete task so that I can keep track of my existence.
-
-As a user, I want to be able to search for other lists so I cannot be a boring square. 
-
-# Demo User
-
-As a demo user...
-
-### Questions
-> What can a demo user do?
-
-> Does a demo user have to sign up?
-
-> What is the goal of setting up a demo user feature?
-
-### Acceptance Criteria
-> Given the I am a Demo User
-When
-Then
 
 
 # Logout
@@ -162,7 +155,7 @@ When
 Then
 
 # List Summary
-As a logged-in user...
+As a user, I want to be able to look at a summary of my completed/incomplete task so that I can keep track of my existence.
 
 ### Questions
 > How will the list summary be shown?
@@ -173,7 +166,7 @@ Given that I'm a logged-in user
 **Then**
 
 # Search
-As a logged-in user...
+As a user, I want to be able to search for other lists so I cannot be a boring square. 
 
 ### Questions
 > Where will the search be located on the webpage?
