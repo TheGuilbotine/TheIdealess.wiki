@@ -6,14 +6,23 @@ As a new user, I want to be able to create an account to have full access to all
 
 ### Questions
 > How long should the user session last?
+
 > What information are we collecting from the user?
+
 > What does the UX like? What does the form look like? How simple is it?
+
 > Where should the user be redirected after signup?
+
 > What happens if the user has signed up previously? (what makes a user unique?)
+
 > What are the password requirements?
+
 > What happens if the user's password isn't strong enough?
+
 > Are we allowing sign up via OAuth?
+
 > Do we need a confirmation email?
+
 > What routes should we use for sign up?
 
 
@@ -152,7 +161,7 @@ Given that I'm a logged-in user
 When
 Then
 
-# List SUmmary
+# List Summary
 As a logged-in user...
 
 ### Questions
