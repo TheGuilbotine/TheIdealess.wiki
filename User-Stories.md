@@ -1,18 +1,20 @@
-## User Creation
+# User Creation
 As a demo user, I want to be able to use a demo login so that I can see if *WhatsNext* fits my needs.  
 > simulate create / edit task / list 
 
-As a new user, I want to be able to create an account to have full access to all the features of *WhatsNext*. 
-How long should the user session last?
-What information are we collecting from the user?
-What does the UX like? What does the form look like? How simple is it?
-Where should the user be redirected after signup?
-What happens if the user has signed up previously? (what makes a user unique?)
-What are the password requirements?
-What happens if the user's password isn't strong enough?
-Are we allowing sign up via OAuth?
-Do we need a confirmation email?
-What routes should we use for sign up?
+As a new user, I want to be able to create an account to have full access to all the features of *WhatsNext*.
+
+### Questions
+> How long should the user session last?
+> What information are we collecting from the user?
+> What does the UX like? What does the form look like? How simple is it?
+> Where should the user be redirected after signup?
+> What happens if the user has signed up previously? (what makes a user unique?)
+> What are the password requirements?
+> What happens if the user's password isn't strong enough?
+> Are we allowing sign up via OAuth?
+> Do we need a confirmation email?
+> What routes should we use for sign up?
 
 
 
@@ -69,7 +71,154 @@ Then I will be redirected to the /login route
 
 As a user, I want to be able to look at a summary of my completed/incomplete task so that I can keep track of my existence.
 
-As a user, I want to be able to search for other lists so I can not be a boring square. 
+As a user, I want to be able to search for other lists so I cannot be a boring square. 
+
+# Demo User
+
+As a demo user...
+
+### Questions
+> What can a demo user do?
+
+> Does a demo user have to sign up?
+
+> What is the goal of setting up a demo user feature?
+
+### Acceptance Criteria
+> Given the I am a Demo User
+When
+Then
 
 
- 
+# Logout
+As a logged-in user...
+
+### Questions
+> How do I logout as a logged-in user?
+
+> Where will the user be redirected after logging out?
+
+### Acceptance Criteria
+> Given that I am a Logged-in User
+When
+Then
+
+# Account
+As a logged-in user, ...
+
+### Questions
+> What will be the route for this page?
+
+> Does the user have to be logged in to see this page?
+
+> Where will the user access this page?
+
+> Will the user have a separate Account page?
+
+What will the account page be called?
+
+> What will the user be able to do on the Account page?
+
+> Will users be able to change their username?
+
+> Will users be able to change their password here?
+
+> Will users be able to navigate to their Rewards page from here?
+
+### Acceptance Criteria
+Given that I'm a logged-out user:
+When
+Then
+Given that I'm a logged-in user:
+When
+Then
+
+# Lists
+As a logged-in user...
+
+### Questions
+> How does a user create a list?
+
+> What does a list comprise of?
+
+> Will the user be able to add existing *reminders* to a list?
+
+> Will the user be able to delete a list?
+
+> What if a user creates a *reminder* that is not assigned to a list?
+
+### Acceptance Criteria
+Given that I'm a logged-in user
+When
+Then
+
+# List SUmmary
+As a logged-in user...
+
+### Questions
+> How will the list summary be shown?
+
+### Acceptance Criteria
+Given that I'm a logged-in user
+**When**
+**Then**
+
+# Search
+As a logged-in user...
+
+### Questions
+> Where will the search be located on the webpage?
+
+> What will be the visual features indicating it is the search bar?
+
+> What is the purpose of the search bar?
+
+### Acceptance Criteria
+Given that I'm a logged-in user:
+**When**
+**Then**
+Given that I'm a logged-out user:
+**When**
+**then**
+
+# Tasks
+As a logged-in user...
+
+### Questions
+> What will be the route for this page?
+
+> Can a user view all of their Tasks without them being sorted into individual Lists?
+
+> Will the page refresh when a user adds a new Task?
+
+> What happens if a user tries to add an empty/blank Task to a list?
+
+> How will the user know what Task they are editing?
+
+> How will a user mark a Task as complete
+
+> Will a user be able to add Notes to a Task?
+
+> Can a user assign a Due Date to a Task?
+
+> Can a user edit a Task name?
+
+> Can a user delete a task Name?
+
+> Can a user recover a deleted Task?
+
+> Will a user be able to see completed Tasks?
+
+> What will happen when a user completes a task?
+
+### Acceptance Criteria
+Given that I'm a logged-in user/
+**When**
+**Then**
+Given that I'm a logged-out user/
+**When**
+**then**
+
+# Bonuses
+### Questions
+### Acceptance Criteria
