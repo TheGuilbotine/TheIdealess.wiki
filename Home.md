@@ -13,7 +13,7 @@ List of user stories for each feature and their respective acceptance criteria
 [User Stories](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories)
 
 ## Database Schema
-Schema of the PostgresQL database
+Schema of the PostgreSQL database
 [Database Schema](https://github.com/TheGuilbotine/TheIdealess/wiki/DB-Schema)
 
 ## API routes
