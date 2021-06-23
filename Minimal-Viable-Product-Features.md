@@ -1,24 +1,25 @@
-## Create User, Guest Demo Login, Account
-1. Users can signup, signin, logout.
+## Create Explorer/Adventurer // User, Flight Simulator // Guest Demo Login, Base Camp/Home Sweet Home // Account // Home is where the adventure begins
+1. Users can sign-up, sign-in, logout.
 2. Use the demo to try the site. (Demo has limited features)
 
-## Next Tasks?
+## Next Pit Stop/Itinerary? // Tasks
 1. Add, edit - marked complete, and delete tasks.
 2. Set a due date.
 3. Add to different List.
 4. Add comment to task.
 
-## Lists
+## Road Maps // Lists
 1. Create, edit, delete lists.
 2. Add (BONUS order tasks).
 3. View all tasks in list. 
 4. BONUS add tags.
 
-## Summary
+## Low Down // Summary
 1. View summary lists based on criteria: Today, Tomorrow, Complete, Incomplete.
 
-## Search
-1. ***Change to Not be based on tags*** Find list based on tags: name, country, city, duration, time of year, importance, and users.
+## Explore // Search
+1. Find list based on tags: name, country, city, duration, time of year, importance, and users. Custom hash tags?
+Or by username or list name?
 
 ## BONUS
 
@@ -36,3 +37,5 @@
 
 ### Distance Toggle
 1. A distance to toggle on and off depending on planning or in travel.
+
+### Delete Account
