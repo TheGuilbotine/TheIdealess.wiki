@@ -52,7 +52,7 @@ __TaskTypes__ PK Yes, Unique Yes
 **Sequelize Associations**
 hasMany Tasks
 
-##Tasks
+## Tasks
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, PK |
