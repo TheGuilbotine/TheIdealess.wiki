@@ -3,11 +3,11 @@
 As an unauthorized user, I want to be able to create an account via a signup form to have full access to all the features of *WhatsNext*.
 
 ### Questions❓ 
-> 1. **What will be required to sign up?**
-A user will be required to provide a username and a valid email address when signing up.
+1. **What will be required to sign up?**
+    1. A user will be required to provide a username and a valid email address when signing up.
 
-> **Will we confirm the password during signup?**
-Yes, the password will be verified with a confirm password field.
+1. **Will we confirm the password during signup?**
+    1. Yes, the password will be verified with a confirm password field.
 
 > **How long should the user session last?**
  user session will last fro 15 minutes.
