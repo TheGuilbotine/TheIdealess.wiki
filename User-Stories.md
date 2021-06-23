@@ -127,40 +127,38 @@ As a logged-in user, ...
 
 ### Questions❓ 
 > **What will be the route for this page?** 
-/Dashboard
+/dashboard
 
 > **Does the user have to be logged in to see this page?**
 Yes
 
 > **Where will the user access this page?**
-Icon located somewhere at the top will persist across all pages. 
-
-> **Will the user have a separate Account page?**
+By an icon located somewhere at the top of the page. It will persist across all pages.
 
 > **What will the account page be called?**
 My Map **TBD**
 
 > **What will the user be able to do on the Account page?**
-Users will be able to view their task / list and miniplate them. 
+Users will be able to view their tasks / lists and manipulate them. 
 
 > **Will users be able to change their username?**
-Yes! there will be a small settings pop-up where user name can be edited. 
+Yes! there will be a small settings pop-up where usernames can be edited. 
 
 > **Will users be able to change their password here?**
-Yes! Users will be able to change their passwords, email addresses will not be allowed changed. 
+Yes! Users will be able to change their passwords, email addresses will not be allowed to be changed. 
 
 
 > **Will users be able to navigate to their Rewards page from here?**
 TBD - Yes! Users will be able to navigate to their 
 
 ### Acceptance Criteria ✅ 
-Given that I'm a logged-out user:
-When the landing page is displayed that gives a brief description of the app.
-Then I will be able to click a log-in button.
+Given that I'm a **logged-out** user:
+**When** the landing page is displayed it gives a brief description of the app.
+**Then** I will be able to click a log-in button.
 
-Given that I'm a logged-in user:
-When I can view my dashboard.
-Then I am able to interact with my task and list. 
+Given that I'm a **logged-in** user:
+**When** I can view my dashboard.
+**Then** I am able to interact with my tasks and lists. 
 
 # Lists📝 
 As a **logged-in** user, I want to be able to make a list of tasks, so that I can have reminders and suggestions for travel plans, preparation and enjoyment.
@@ -212,22 +210,22 @@ As a user, I want to be able to search for other lists so I cannot be a boring s
 
 ### Questions❓ 
 > **Where will the search be located on the webpage?**
-TBD A search bar will be located at in the middle of the page at the top.  
+TBD A search bar will be located in the middle of the page at the top.  
 
 > **What will be the visual features indicating it is the search bar?**
 the search bar will be represented by a contrasting input box with a magnifying glass icon button that will serve as the "search" button. 
 
 > **What is the purpose of the search bar?**
-The search bar will allow users to search other list \ task by keyword which will return list \ task that have similar tags on them. 
+The search bar will allow users to search other lists \ tasks by keyword which will return lists \ tasks that have similar tags on them. 
 
 ### Acceptance Criteria ✅ 
-Given that I'm a logged-in user:
+Given that I'm a **logged-in** user:
 **When**: I will be able to find a search bar located at the top at my dashboard. 
-**Then**: I will be able to search for other task \ list via keyword. 
+**Then**: I will be able to search for other tasks \ lists via keywords. 
 
-Given that I'm a logged-out user:
-**When**: I will only be able to search list in task in a demo capacity but the results will be limited to the top 5 results. 
-**then**: I will covet the ability to see more list and task to decide what's next for my weekend. 
+Given that I'm a **logged-out** user:
+**When**: I will only be able to search lists and tasks in a demo capacity, the results will be limited to the top 5 results. 
+**then**: I will covey the ability to see more lists and tasks to decide what's next for my weekend. 
 
 # Tasks
 As a **logged-in** user, I want to be able to make and view tasks on lists, so that I can have reminders and suggestions for travel plans, preparation and enjoyment.
