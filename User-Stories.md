@@ -1,27 +1,45 @@
-# User Creation 
+## Sign Up
 
-As a new user, I want to be able to create an account to have full access to all the features of *WhatsNext*.
+As an unauthorized user, I want to be able to create an account via a signup form to have full access to all the features of *WhatsNext*.
 
 ### Questions❓ 
-> **How long should the user session last?**
+1. **What will be required to sign up?**
+    1. A user will be required to provide a username and a valid email address when signing up.
 
-> **What information are we collecting from the user?**
+> 2. **Will we confirm the password during signup?**
+>     1. Yes, the password will be verified with a confirm password field.
 
-> **What does the UX like? What does the form look like? How simple is it?**
+> 3. **How long should the user session last?**
+>     1. A user session will last fro 15 minutes.
 
-> **Where should the user be redirected after signup?**
+> 4. **What does the UX like? What does the form look like? How simple is it?**
+>     1. The UX will be simple/modern and the form will have the fields: username, password, first name, last name, city, country, confirm password.
 
-> **What happens if the user has signed up previously? (what makes a user unique?)**
+> 5. **Where should the user be redirected after signup?**
+>     1. The new user will be redirected to the /home route.
 
-> **What are the password requirements?**
+> 6. **What happens if the user has signed up previously? (what makes a user unique?)**
+>     1. An error will occur and inform that sign up was unsuccessful. An email will make a user unique.
 
-> **What happens if the user's password isn't strong enough?**
+> 7. **What are the password requirements?**
+>     1. A password will require a length of at least 8 characters. It will also require at least one lower case letter, one upper case letter, one number, and one symbol.
 
-> **Are we allowing sign up via OAuth?**
+> 8. **What happens if the user's password isn't strong enough?**
+>     1. The form will render again and an error will be provided to the user, stating that the password requires certain criteria.
 
-> **Do we need a confirmation email?**
+> 9. **Are we allowing sign up via OAuth?**
+>     1. No, OAuth will not be required for sign up.
 
-> **What routes should we use for sign up?**
+> 10. **Do we need a confirmation email?**
+>     1. No, there will not be a need for a confirmation email.
+
+> 11. **What routes should we use for sign up?**
+>     1. The route /register will be used for sign up.
+
+### Acceptance Criteria ✅ 
+> Given that I am a user who has not signed up:
+When
+Then
 
 # Demo User
 
@@ -144,7 +162,7 @@ Given that I'm a logged-in user:
 When I can view my dashboard.
 Then I am able to interact with my task and list. 
 
-# Lists
+# Lists📝 
 As a **logged-in** user, I want to be able to make a list of tasks, so that I can have reminders and suggestions for travel plans, preparation and enjoyment.
 
 ### Questions❓ 
@@ -177,11 +195,11 @@ there will be a "Yet to be assigned" list that unassigned tasks will default to.
 # List Summary
 As a **logged-in user**, I want to be able to look at a summary of my complete/incomplete tasks so that I can keep track of planning, prep, and enjoyment of my travel.
 
-### Questions
+### Questions❓ 
 > **How will the list summary be shown?**
 Each list should be displayed by name along with a number in red indicating how many tasks are left to be completed on that list.
 
-### Acceptance Criteria
+### Acceptance Criteria ✅ 
 Given that I'm a **logged-in** user:
 **When** I am on my dashboard
 **Then** I will see a list of all of my chores on one part of the page.
@@ -189,10 +207,10 @@ Given that I'm a **logged-in** user:
 **When** I look at my lists
 **Then** I will see the name of each list and the number of incomplete tasks associated with that list.
 
-# Search
+# Search 🔍 
 As a user, I want to be able to search for other lists so I cannot be a boring square. 
 
-### Questions
+### Questions❓ 
 > **Where will the search be located on the webpage?**
 TBD A search bar will be located at in the middle of the page at the top.  
 
@@ -257,7 +275,7 @@ Yes, completed tasks will stay on the list but crossed out and be added to a com
 > **What will happen when a user completes a task?**
 Potential css styling of the task completed, crossing it out, putting a line through it, changing the color, etc.
 
-### Acceptance Criteria
+### Acceptance Criteria ✅ 
 Given that I'm a **logged-in** user:
 **When** I try to access the Tasks page
 **Then** I will be sent to the /dashboard path with AJAX.
