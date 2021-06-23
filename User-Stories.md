@@ -149,19 +149,19 @@ As a **logged-in** user, I want to be able to make a list of tasks, so that I ca
 
 ### Questions❓ 
 > **How does a user create a list?**
-A: By using a "Create" button allowing them to create a new list on their dashboard(homepage?).
+By using a "Create" button allowing them to create a new list on their dashboard(homepage?).
 
 > **What does a list comprise of?**
-A: a list comprises of a name describing what the tasks are based around and the tasks that the user can add.
+a list comprises of a name describing what the tasks are based around and the tasks that the user can add.
 
 > **Will the user be able to add existing *reminders* to a list?**
-A: a user should be able to select a task and move it to a selected list.
+a user should be able to select a task and move it to a selected list.
 
 > **Will the user be able to delete a list?**
-A: using a "Delete this List" button the user should be able to remove a list from his homepage.
+using a "Delete this List" button the user should be able to remove a list from his homepage.
 
 > **What if a user creates a *reminder* that is not assigned to a list?**
-A: there will be a "Yet to be assigned" list that unassigned tasks will default to.
+there will be a "Yet to be assigned" list that unassigned tasks will default to.
 
 ### Acceptance Criteria
 **Given** that I'm a **logged-in** user:
@@ -179,7 +179,7 @@ As a **logged-in user**, I want to be able to look at a summary of my complete/i
 
 ### Questions
 > **How will the list summary be shown?**
-A: Each list should be displayed by name along with a number in red indicating how many tasks are left to be completed on that list.
+Each list should be displayed by name along with a number in red indicating how many tasks are left to be completed on that list.
 
 ### Acceptance Criteria
 Given that I'm a **logged-in** user:
@@ -216,47 +216,47 @@ As a **logged-in** user, I want to be able to make and view tasks on lists, so t
 
 ### Questions❓ 
 > **What will be the route for this page?**
-A: This page will be found at either /homepage /dashboard or another fun path name TBD.
+This page will be found at either /homepage /dashboard or another fun path name TBD.
 
 > **Can a user view all of their Tasks without them being sorted into individual Lists?**
-A: Yes a user will be able to see a main list with all incomplete tasks
+Yes a user will be able to see a main list with all incomplete tasks
 
 > **How will a user add a new Task?**
-A: A user will click on a list to add a Task to that list, and there will be a text bar with an "Add Task" placeholder prompt
+A user will click on a list to add a Task to that list, and there will be a text bar with an "Add Task" placeholder prompt
 When the user clicks into the text bar and starts typing, the "Add this Task" button will appear.
 
 > **Will the page refresh when a user adds a new Task?**
-A: No the application will be using AJAX.
+No, the application will be using AJAX.
 
 > **What happens if a user tries to add an empty/blank Task to a list?**
-A: The "Add this Task" button will be disabled until the user starts to type.
+The "Add this Task" button will be disabled until the user starts to type.
 
 > **How will the user know what Task they are editing?**
-A: The Task will be highlighted once selected.
+The Task will be highlighted once selected.
 
 > **How will a user mark a Task as complete**
-A: TBD, but perhaps there will be a select dropdown beside the task that has options to delete, edit, mark as complete. Then the task can be scratched out, crossed out, or some type of CSS property can be applied to the complete task. Alternatively, the task can be removed and sent to a completed list.
+TBD, but perhaps there will be a select dropdown beside the task that has options to delete, edit, mark as complete. Then the task can be scratched out, crossed out, or some type of CSS property can be applied to the complete task. Alternatively, the task can be removed and sent to a completed list.
 
 > **Will a user be able to add Notes to a Task?**
-A: If implementation is not too difficult yes the user will be able to add notes to each task.
+If implementation is not too difficult yes the user will be able to add notes to each task.
 
 > **Can a user assign a Due Date to a Task?**
-A: Perhaps, but for now the user can just write in the text of Task when they should do it by. Potential later features can have this.
+Perhaps, but for now the user can just write in the text of Task when they should do it by. Potential later features can have this.
 
 > **Can a user edit a Task name?**
-A: Yes a user can edit a task via an edit button or drop down select. Depending on which route we use.
+Yes, a user can edit a task via an edit button or drop down select. Depending on which route we use.
 
 > **Can a user delete a Task?**
-A: Yes a user can delete a task via an edit button or drop down select. Depending on which route we use.
+Yes, a user can delete a task via an edit button or drop down select. Depending on which route we use.
 
 > **Can a user recover a deleted Task?**
-A: Yes, deleted Tasks will go to a deleted tasks list. Maybe for a later feature.
+Yes, deleted Tasks will go to a deleted tasks list. Maybe for a later feature.
 
 > **Will a user be able to see completed Tasks?**
-A: Yes, completed tasks will stay on the list but crossed out and be added to a completed task list. Or tasks will just go to a completed task list.
+Yes, completed tasks will stay on the list but crossed out and be added to a completed task list. Or tasks will just go to a completed task list.
 
 > **What will happen when a user completes a task?**
-A: potential css styling of the task completed, crossing it out, putting a line through it, changing the color, etc.
+Potential css styling of the task completed, crossing it out, putting a line through it, changing the color, etc.
 
 ### Acceptance Criteria
 Given that I'm a **logged-in** user:
