@@ -149,7 +149,7 @@ As a **logged-in** user, I want to be able to make a list of tasks, so that I ca
 
 ### Questions❓ 
 > **How does a user create a list?**
-By using a "Create" button allowing them to create a new list on their dashboard(homepage?).
+By using a "Create" button allowing them to create a new list on their dashboard.
 
 > **What does a list comprise of?**
 a list comprises of a name describing what the tasks are based around and the tasks that the user can add.
@@ -158,7 +158,7 @@ a list comprises of a name describing what the tasks are based around and the ta
 a user should be able to select a task and move it to a selected list.
 
 > **Will the user be able to delete a list?**
-using a "Delete this List" button the user should be able to remove a list from his homepage.
+using a "Delete this List" button the user should be able to remove a list from his dashboard.
 
 > **What if a user creates a *reminder* that is not assigned to a list?**
 there will be a "Yet to be assigned" list that unassigned tasks will default to.
@@ -183,7 +183,7 @@ Each list should be displayed by name along with a number in red indicating how 
 
 ### Acceptance Criteria
 Given that I'm a **logged-in** user:
-**When** I am on my (homepage or dashboard?)
+**When** I am on my dashboard
 **Then** I will see a list of all of my chores on one part of the page.
 
 **When** I look at my lists
@@ -216,14 +216,13 @@ As a **logged-in** user, I want to be able to make and view tasks on lists, so t
 
 ### Questions❓ 
 > **What will be the route for this page?**
-This page will be found at either /homepage /dashboard or another fun path name TBD.
+This page will be found at either /dashboard or another fun path name TBD.
 
 > **Can a user view all of their Tasks without them being sorted into individual Lists?**
-Yes a user will be able to see a main list with all incomplete tasks
+Yes, a user will be able to see a main list with all incomplete tasks
 
 > **How will a user add a new Task?**
-A user will click on a list to add a Task to that list, and there will be a text bar with an "Add Task" placeholder prompt
-When the user clicks into the text bar and starts typing, the "Add this Task" button will appear.
+A user will click on a list to add a Task to that list, and there will be a text bar with an "Add Task" placeholder prompt, when the user clicks into the text bar and starts typing, the "Add this Task" button will appear.
 
 > **Will the page refresh when a user adds a new Task?**
 No, the application will be using AJAX.
@@ -261,13 +260,13 @@ Potential css styling of the task completed, crossing it out, putting a line thr
 ### Acceptance Criteria
 Given that I'm a **logged-in** user:
 **When** I try to access the Tasks page
-**Then** I will be sent to the /dashboard or /homepage path with AJAX.
+**Then** I will be sent to the /dashboard path with AJAX.
 
 **When** I click on a list to view the Tasks on that list
 **Then** I will see that list and its contents.
 
 **When** I click on a Task
-*Then** I will be redirected to /dashboard? with AJAX.
+*Then** I will be redirected to /dashboard with AJAX.
 
 **When** I click on "Add Task" and start typing in the text field
 **Then** The "Add this Task" button will appear and become clickable.
