@@ -11,8 +11,10 @@
 
 **Indexes**
 __Users__ PK Yes, Unique Yes
+
 **Constraints**
 __email__ Unique(email)
+
 **Sequelize Associations**
 hasMany Lists
 
@@ -28,8 +30,10 @@ hasMany Lists
 
 **Indexes**
 __Lists__ PK Yes, Unique Yes
+
 **Constraints**
 __userId__ FK Yes references Users(id)
+
 **Sequelize Associations**
 hasMany Tasks
 belongsTo Users
@@ -44,6 +48,7 @@ belongsTo Users
 
 **Indexes**
 __TaskTypes__ PK Yes, Unique Yes
+
 **Sequelize Associations**
 hasMany Tasks
 
@@ -62,9 +67,11 @@ hasMany Tasks
 
 **Indexes**
 __Tasks__ PK Yes, Unique Yes
+
 **Constraints**
 __listId__ FK Yes references Lists(id)
 __taskTypeId__ FK Yes references TaskTypes(id)
+
 **Sequelize Associations**
 belongsTo Lists
 belongsTo TaskTypes
