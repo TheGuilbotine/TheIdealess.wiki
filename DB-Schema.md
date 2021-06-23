@@ -43,6 +43,7 @@ belongsTo Users
 | ----------- | --------- | ------- |
 | id | integer | not null, PK |
 | taskType | string | not null |
+| location | string | |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 
