@@ -3,43 +3,43 @@
 As an unauthorized user, I want to be able to create an account via a signup form to have full access to all the features of *WhatsNext*.
 
 ### Questions❓ 
-1. **What will be required to sign up?**
-    1. A user will be required to provide a username and a valid email address when signing up.
+> **What will be required to sign up?**
+A user will be required to provide a username and a valid email address when signing up.
 
-> 2. **Will we confirm the password during signup?**
->     1. Yes, the password will be verified with a confirm password field.
+> **Will we confirm the password during signup?**
+Yes, the password will be verified with a confirm password field.
 
-> 3. **How long should the user session last?**
->     1. A user session will last fro 15 minutes.
+> **How long should the user session last?**
+ user session will last fro 15 minutes.
 
-> 4. **What does the UX like? What does the form look like? How simple is it?**
->     1. The UX will be simple/modern and the form will have the fields: username, password, first name, last name, city, country, confirm password.
+> **What does the UX like? What does the form look like? How simple is it?**
+The UX will be simple/modern and the form will have the fields: username, password, first name, last name, city, country, confirm password.
 
-> 5. **Where should the user be redirected after signup?**
->     1. The new user will be redirected to the /home route.
+> **Where should the user be redirected after signup?**
+The new user will be redirected to the /home route.
 
-> 6. **What happens if the user has signed up previously? (what makes a user unique?)**
->     1. An error will occur and inform that sign up was unsuccessful. An email will make a user unique.
+> **What happens if the user has signed up previously? (what makes a user unique?)**
+An error will occur and inform that sign up was unsuccessful. An email will make a user unique.
 
-> 7. **What are the password requirements?**
->     1. A password will require a length of at least 8 characters. It will also require at least one lower case letter, one upper case letter, one number, and one symbol.
+> **What are the password requirements?**
+A password will require a length of at least 8 characters. It will also require at least one lower case letter, one upper case letter, one number, and one symbol.
 
-> 8. **What happens if the user's password isn't strong enough?**
->     1. The form will render again and an error will be provided to the user, stating that the password requires certain criteria.
+> **What happens if the user's password isn't strong enough?**
+The form will render again and an error will be provided to the user, stating that the password requires certain criteria.
 
-> 9. **Are we allowing sign up via OAuth?**
->     1. No, OAuth will not be required for sign up.
+> **Are we allowing sign up via OAuth?**
+No, OAuth will not be required for sign up.
 
-> 10. **Do we need a confirmation email?**
->     1. No, there will not be a need for a confirmation email.
+> **Do we need a confirmation email?**
+No, there will not be a need for a confirmation email.
 
-> 11. **What routes should we use for sign up?**
->     1. The route /register will be used for sign up.
+> **What routes should we use for sign up?**
+he route /register will be used for sign up.
 
 ### Acceptance Criteria ✅ 
 > Given that I am a user who has not signed up:
-When
-Then
+**When** I click the "Begin to Explore"(ideas?)
+**Then** I will be prompted to enter information to complete a user sign-up.
 
 # Demo User
 
