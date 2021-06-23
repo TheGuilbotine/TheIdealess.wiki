@@ -33,3 +33,6 @@
 
 ### Tasks
 1. Calculate number of tasks completed in the dashboard.
+
+### Distance Toggle
+1. A distance to toggle on and off depending on planning or in travel.
