@@ -123,14 +123,14 @@ When
 Then
 
 # Account
-As a logged-in user, ...
+As a logged-in user, I want to be able to interact and manipulate my account settings as well as my list and task. 
 
 ### Questions❓ 
 > **What will be the route for this page?** 
 /dashboard
 
 > **Does the user have to be logged in to see this page?**
-Yes
+Yes, Demo users will see a mock-up dashboard but functionality will be limited.
 
 > **Where will the user access this page?**
 By an icon located somewhere at the top of the page. It will persist across all pages.
@@ -168,7 +168,7 @@ As a **logged-in** user, I want to be able to make a list of tasks, so that I ca
 By using a "Create" button allowing them to create a new list on their dashboard.
 
 > **What does a list comprise of?**
-a list comprises of a name describing what the tasks are based around and the tasks that the user can add.
+a list comprised of a name describing what the tasks are based around and the tasks that the user can add.
 
 > **Will the user be able to add existing *reminders* to a list?**
 a user should be able to select a task and move it to a selected list.
