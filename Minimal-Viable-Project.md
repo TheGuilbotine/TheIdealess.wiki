@@ -1,9 +1,6 @@
-## Create User and Guest Demo Login
+## Create User, Guest Demo Login, Account
 1. Users can signup, signin, logout.
 2. Use the demo to try the site. (Demo has limited features)
-
-## Account
-1. View their user profile, lists, and subtasks.
 
 ## Next Tasks?
 1. Add, edit - marked complete, and delete tasks.
