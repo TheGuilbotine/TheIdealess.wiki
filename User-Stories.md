@@ -34,7 +34,7 @@ No, OAuth will not be required for sign up.
 No, there will not be a need for a confirmation email.
 
 > **What routes should we use for sign up?**
-he route /register will be used for sign up.
+The route /register will be used for sign up.
 
 ### Acceptance Criteria ✅ 
 > Given that I am a user who has not signed up:
