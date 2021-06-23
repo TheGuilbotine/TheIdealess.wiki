@@ -8,6 +8,7 @@
 | hashedPassword | string | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
+
 **Indexes**
 __Users__ PK Yes, Unique Yes
 **Constraints**
@@ -24,6 +25,7 @@ hasMany Lists
 | userId  | integer | not null, FK |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
+
 **Indexes**
 __Lists__ PK Yes, Unique Yes
 **Constraints**
@@ -39,6 +41,7 @@ belongsTo Users
 | taskType | string | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
+
 **Indexes**
 __TaskTypes__ PK Yes, Unique Yes
 **Sequelize Associations**
@@ -56,6 +59,7 @@ hasMany Tasks
 | taskTypeId | integer | not null, FK |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
+
 **Indexes**
 __Tasks__ PK Yes, Unique Yes
 **Constraints**
