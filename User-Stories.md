@@ -1,47 +1,67 @@
 ## Sign Up
 
-As an unauthorized user, I want to be able to create an account via a signup form to have full access to all the features of *WhatsNext*.
+As an unauthorized user, I want to be able to create an account via a signup form to have full access to all the features of **WhatsNext**.
 
 ### Questions❓ 
 1. **What will be required to sign up?**
-    1. A user will be required to provide a username and a valid email address when signing up.
+    > A user will be required to provide a username and a valid email address when signing up.
 
-1. **Will we confirm the password during signup?**
-    1. Yes, the password will be verified with a confirm password field.
+2. **Will we confirm the password during signup?**
+    > Yes, the password will be verified with a confirm password field.
 
-> **How long should the user session last?**
- user session will last fro 15 minutes.
+3. **How long should the user session last?**
+    > A user session will last fro 15 minutes.
 
-> **What does the UX like? What does the form look like? How simple is it?**
-The UX will be simple/modern and the form will have the fields: username, password, first name, last name, city, country, confirm password.
+4. **What does the UX like? What does the form look like? How simple is it?**
+    > The UX will be simple/modern and the form will have the fields: username, password, first name, last name, city, country, confirm password.
 
-> **Where should the user be redirected after signup?**
-The new user will be redirected to the /home route.
+5. **Where should the user be redirected after signup?**
+    > The new user will be redirected to the /home route.
 
-> **What happens if the user has signed up previously? (what makes a user unique?)**
-An error will occur and inform that sign up was unsuccessful. An email will make a user unique.
+6. **What happens if the user has signed up previously? (what makes a user unique?)**
+    > An error will occur and inform that sign up was unsuccessful. An email will make a user unique.
 
-> **What are the password requirements?**
-A password will require a length of at least 8 characters. It will also require at least one lower case letter, one upper case letter, one number, and one symbol.
+7. **What are the password requirements?**
+    > A password will require a length of at least 8 characters. It will also require at least one lower case letter, one upper case letter, one number, and one symbol.
 
-> **What happens if the user's password isn't strong enough?**
-The form will render again and an error will be provided to the user, stating that the password requires certain criteria.
+8. **What happens if the user's password isn't strong enough?**
+    > The form will render again and an error will be provided to the user, stating that the password requires certain criteria.
 
-> **Are we allowing sign up via OAuth?**
-No, OAuth will not be required for sign up.
+9. **Are we allowing sign up via OAuth?**
+    > No, OAuth will not be required for sign up.
 
-> **Do we need a confirmation email?**
-No, there will not be a need for a confirmation email.
+10. **Do we need a confirmation email 📬 ?**
+    > No, there will not be a need for a confirmation email 📬 .
 
-> **What routes should we use for sign up?**
-The route /register will be used for sign up.
+11. **What routes should we use for sign up?**
+    > The route /register will be used for sign up.
 
 ### Acceptance Criteria ✅ 
-> Given that I am a user who has not signed up:
-**When** I click the "Begin to Explore"(ideas?)
-**Then** I will be prompted to enter information to complete a user sign-up.
 
-# Demo User
+#### Given that I am a user who has not signed up:
+
+1. **When** I am at the route `/signup`
+    > **Then** there will be a sign-up form with the fields _First Name_, _Last Name_, _Email Address_, _Password_, and _Confirm Password_.
+
+2. **When** I submit and fill out the form with an email or username that already exists
+    > **Then** an error message will display above the form in red that the email and/or username is already in use.
+
+3. **When** I submit and fill out the form with a password doesn't match the confirm password or if it is shorter than 8 characters and without one lowercase/uppercase alpha character, number, and symbol
+    > **Then** an error message will display above the form in red, stating that the password is incorrect or not matching the confirmed password.
+
+4. **When** I submit and fill out the form with valid fields
+    > **Then** the new user account will be created and the user will be redirected to the _/home_ route.
+
+5. **When** I click the `Begin to Explore`
+    > **Then** I will be prompted to enter information to complete a user sign-up.
+
+#### Given that I am a user who has just signed up:
+
+1. **When** I refresh the home page
+
+    > **Then** I will still be logged in.
+
+## Demo User
 
 As a demo user, I want to be able to use a demo login so that I can see if *WhatsNext* fits my needs.  
 > simulate create / edit task / list
@@ -58,7 +78,7 @@ As a demo user, I want to be able to use a demo login so that I can see if *What
 When
 Then
 
-# Login
+## Login
 As a user, I want to be able to create tasks and lists so that I can keep track of things I want to accomplish.
 
 ### Questions❓ 
@@ -109,7 +129,7 @@ When I try to navigate to the homepage at the / route
 Then I will be redirected to the /login route
 
 
-# Logout
+## Logout
 As a logged-in user...
 
 ### Questions❓ 
@@ -122,7 +142,7 @@ As a logged-in user...
 When
 Then
 
-# Account
+## Account
 As a logged-in user, I want to be able to interact and manipulate my account settings as well as my list and task. 
 
 ### Questions❓ 
@@ -160,7 +180,7 @@ Given that I'm a **logged-in** user:
 **When** I can view my dashboard.
 **Then** I am able to interact with my tasks and lists. 
 
-# Lists📝 
+## Lists📝 
 As a **logged-in** user, I want to be able to make a list of tasks, so that I can have reminders and suggestions for travel plans, preparation and enjoyment.
 
 ### Questions❓ 
@@ -190,7 +210,7 @@ there will be a "Yet to be assigned" list that unassigned tasks will default to.
 **When** I select a task by clicking on the task text.
 **Then** I will have a dropdown menu allowing me to move this task to another list.
 
-# List Summary
+## List Summary
 As a **logged-in user**, I want to be able to look at a summary of my complete/incomplete tasks so that I can keep track of planning, prep, and enjoyment of my travel.
 
 ### Questions❓ 
@@ -205,7 +225,7 @@ Given that I'm a **logged-in** user:
 **When** I look at my lists
 **Then** I will see the name of each list and the number of incomplete tasks associated with that list.
 
-# Search 🔍 
+## Search 🔍 
 As a user, I want to be able to search for other lists so I cannot be a boring square. 
 
 ### Questions❓ 
@@ -227,7 +247,7 @@ Given that I'm a **logged-out** user:
 **When**: I will only be able to search lists and tasks in a demo capacity, the results will be limited to the top 5 results. 
 **then**: I will covey the ability to see more lists and tasks to decide what's next for my weekend. 
 
-# Tasks
+## Tasks
 As a **logged-in** user, I want to be able to make and view tasks on lists, so that I can have reminders and suggestions for travel plans, preparation and enjoyment.
 
 ### Questions❓ 
@@ -316,6 +336,6 @@ Given that I'm a **logged-out** user:
 **When** I try to access the Tasks page
 **then** I will be redirected to the '/' path.
 
-# Bonuses
+## Bonuses
 ### Questions
 ### Acceptance Criteria
