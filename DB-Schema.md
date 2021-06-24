@@ -1,7 +1,7 @@
 ![DataBase Schema connections](https://github.com/TheGuilbotine/TheIdealess/blob/main/db-schema.png)
 
 
-#Data Schema
+# Data Schema
 
 ## Users
 | column name | data type | details |
