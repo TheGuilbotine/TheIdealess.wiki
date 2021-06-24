@@ -7,7 +7,7 @@
 | [Account](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#account) |
 | [Lists](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#lists) |
 | [List Summary](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#list-summary) |
-| [Search](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#search) |
+| [Search](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#search-) |
 | [Tasks](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#tasks) |
 | [Bonuses](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#bonuses) |
 
