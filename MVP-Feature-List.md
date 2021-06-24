@@ -1,12 +1,15 @@
+Minimal Viable Product Feature List
+
 ## Create Explorer/Adventurer // User, Flight Simulator // Guest Demo Login, Base Camp/Home Sweet Home // Account // Home is where the adventure begins
-1. Users can sign-up, sign-in, logout.
-2. Use the demo to try the site. (Demo has limited features)
+1. Users are able to sign-up, sign-in, logout.
+2. Users are able to `Test Drive` or demo the site with limited features.
 
 ## Next Pit Stop/Itinerary? // Tasks
-1. Add, edit - marked complete, and delete tasks.
-2. Set a due date.
-3. Add to different List.
-4. Add comment to task.
+1. Logged in users are able to: 
+    * `Add`, `Edit` e.g. `Mark Complete`, and `Delete` tasks.
+    * Set a due date.
+    * Add to different List.
+    * Add comment to task.
 
 ## Road Maps // Lists
 1. Create, edit, delete lists.
