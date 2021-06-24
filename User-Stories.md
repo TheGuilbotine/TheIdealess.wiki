@@ -16,23 +16,23 @@
 As an **unauthorized user**, I want to be able to create an account via a signup form to have full access to all the features of **WhatsNext**.
 
 ### Questions❓ 
-1. **What will be required to sign up?**
-    > A user will be required to provide a username and a valid email address when signing up.
+1. **What will be required to sign-up?**
+    > A user will be required to provide a username, full name, password, and a valid email address when signing up.
 
-2. **Will we confirm the password during signup?**
+2. **Will we confirm the password during sign-up?**
     > Yes, the password will be verified with a confirm password field.
 
-3. **How long should the user session last?**
+*3. **How long should the user session last?**
     > A user session will last for 15 minutes.
 
-4. **What does the UX like? What does the form look like? How simple is it?**
-    > The UX will be simple/modern and the form will have the fields: username, password, first name, last name, city, country, confirm password.
+4. **What does the User Experience(UX) like? What does the form look like? How simple is it?**
+    > The UX will be simple/modern, incorporating blue and orange color scheme with a logo. The form will have the fields: username, password, first name, last name, city, country, confirm password.
 
 5. **Where should the user be redirected after signup?**
-    > The new user will be redirected to the /home route.
+    > The new user will be redirected to the users `/` route.
 
 6. **What happens if the user has signed up previously? (what makes a user unique?)**
-    > An error will occur and inform that sign up was unsuccessful. An email will make a user unique.
+    > An error will occur and inform that sign up was unsuccessful because that user/email is already in use. An email and username will make a user unique.
 
 7. **What are the password requirements?**
     > A password will require a length of at least 8 characters. It will also require at least one lower case letter, one upper case letter, one number, and one symbol.
@@ -41,7 +41,7 @@ As an **unauthorized user**, I want to be able to create an account via a signup
     > The form will render again and an error will be provided to the user, stating that the password requires certain criteria.
 
 9. **Are we allowing sign up via OAuth?**
-    > No, OAuth will not be required for sign up.
+    > No, OAuth will not be required for sign up. We will be using Session Storage Authentication. We will also be suing csurf protection.
 
 10. **Do we need a confirmation email 📬 ?**
     > No, there will not be a need for a confirmation email 📬 .
@@ -53,42 +53,38 @@ As an **unauthorized user**, I want to be able to create an account via a signup
 
 #### Given that I am a user who has not signed up:
 
-1. **When** I am at the route `/signup`  
+1. **When** I am at the route `/register`,
 
     **Then** there will be a sign-up form with the fields _First Name_, _Last Name_, _Email Address_, _Password_, and _Confirm Password_.
 
-2. **When** I submit and fill out the form with an email or username that already exists
+2. **When** I submit and fill out the form with an email or username that already exists,
 
     **Then** an error message will display above the form in red that the email and/or username is already in use.
 
-3. **When** I submit and fill out the form with a password doesn't match the confirm password or if it is shorter than 8 characters and without one lowercase/uppercase alpha character, number, and symbol
+3. **When** I submit and fill out the form with a password that doesn't match the confirm password or that it is shorter than 8 characters and without one lowercase/uppercase alpha character, number, and symbol,
     
     **Then** an error message will display above the form in red, stating that the password is incorrect or not matching the confirmed password.
 
-4. **When** I submit and fill out the form with valid fields
+4. **When** I submit and fill out the form with valid fields,
     
-    **Then** the new user account will be created and the user will be redirected to the `/home` route.
-
-5. **When** I click the `Begin to Explore`
-    
-    **Then** I will be prompted to enter information to complete a user sign-up.
+    **Then** the new user account will be created and the user will be redirected to the users `/` route.
 
 #### Given that I am a user who has just signed up:
 
-1. **When** I refresh the home page
+1. **When** I refresh the home page,
 
     **Then** I will still be logged in.
 
 ## Demo User
 
-As a **Demo User**, I would like to have partial access in order to see if **WhatsNext** fits my needs and to quickly test all of the basic features.
+As a **Demo User**, I would like to have full access in order to see if **WhatsNext** fits my needs and to quickly test all of the features.
 
 ### Questions❓ 
 1. **What can a demo user do?**
-    > A _Demo User_ will have partial access to the website. They will be able to add tasks, create lists, and view user created lists.
+    > A _Demo User_ will have full access to the website. They will be able to add tasks, create lists, and view user created lists.
 
 2. **Does a demo user have to sign up?**
-    > No, a _Demo User_ will not have to sign up. 
+    > No, a _Demo User_ will not have to sign up. Unless they want to save lists and tasks. Demo users have time limits.
 
 3. **What is the goal of setting up a demo user feature?**
     > To enable a _Demo User_ the ability to test and experience all of the features of **WhatsNext**. 
@@ -98,20 +94,20 @@ As a **Demo User**, I would like to have partial access in order to see if **Wha
 
 1. **When** I push the `Submit` button
 
-    **Then** I will be logged into a pre-seeded account and have partial access to the **WhatsNext** website.
+    **Then** I will be logged into a pre-seeded account and have full access to the **WhatsNext** website.
 
 ## Login
 As a **user**, I want to be able to create tasks and lists so that I can keep track of things I want to accomplish.
 
 ### Questions❓ 
-1. **Will the user enter a username or an email address to log in?**
+1. **Will the user enter a username or an email address to login?**
     > User will log in via email and password
 
 2. **What routes should we use for login?**
     > User will login via `/login` route
 
 3. **Where should the user be redirected after login?**
-    > User will be redirected to the `/` homepage
+    > User will be redirected to the user `/username` homepage
 
 4. **Will we allow OAuth authentication via a third party?**
     > Not yet -- maybe in a future story
@@ -126,7 +122,7 @@ As a **user**, I want to be able to create tasks and lists so that I can keep tr
     > Not yet -- maybe in a future story
 
 8. **Should logging in use session-based or use token-based authentication?**
-    > We will use token-based auth for now
+    > We will use session-based auth for now.
 
 
 ### Acceptance Criteria ✅ 
@@ -143,19 +139,19 @@ As a **user**, I want to be able to create tasks and lists so that I can keep tr
 
     **Then** at the top of the form, I will see a red message Invalid Login :( please try again.
 
-4. **When** I try to fill out the form with a valid email and password and press press Enter or press the `Login` button
+4. **When** I try to fill out the form with a valid email and password and press Enter or press the `Login` button
 
     **Then** I will be redirected to the homepage at the `/` route
 
 #### Given that I am a logged-in user:
-1. **When** I refresh the homepage at the `/` route
+1. **When** I refresh the homepage at the `/:username` route
 
     **Then** I will still be logged in
 
 #### Given that I am a logged-out user:
 1. **When** I try to navigate to the homepage at the `/` route
 
-    **Then** I will be redirected to the `/login` route
+    **Then** Display homepage with log up, sign in, or demo user capabilities.
 
 
 ## Logout
@@ -168,8 +164,8 @@ As a **logged-in user**, I want to be able to end my session and log out of my a
 2. **Where will the user be redirected after logging out?**
     > User will be redirected to the homepage at the `/` route
 
-3. **What happens if user tries to navigate back after logging out?**
-    > User will be redirected to the homepage at the `/` route or user will be redirected to the `/login` route
+3. **What happens if the user tries to navigate back after logging out?**
+    > User will be redirected to the `/login` route
 
 ### Acceptance Criteria ✅ 
 #### Given that I am a _Logged-in_ User:
@@ -183,14 +179,14 @@ As a **logged-in user**, I want to be able to end my session and log out of my a
 
 
 ## Account
-As a **logged-in user**, I want to be able to interact and manipulate my account settings as well as my list and task. 
+As a **logged-in user**, I want to be able to interact and manipulate my account settings as well as my lists and tasks. 
 
 ### Questions❓ 
 1. **What will be the route for this page?** 
-    > `/dashboard`
+    > `/:username`
 
 2. **Does the user have to be logged in to see this page?**
-    > Yes, Demo users will see a mock-up dashboard but functionality will be limited.
+    > Yes, Demo users will see a mock-up dashboard.
 
 3. **Where will the user access this page?**
     > By an icon located somewhere at the top of the page. It will persist across all pages.
