@@ -6,7 +6,7 @@ List of technologies used in this project
 
 ## MVP Feature List
 List of minimal viable product features
-[MVP Feature List](https://github.com/TheGuilbotine/TheIdealess/wiki/Minimal-Viable-Project)
+[MVP Feature List](https://github.com/TheGuilbotine/TheIdealess/wiki/MVP-Feature-List)
 
 ## User Stories
 List of user stories for each feature and their respective acceptance criteria
