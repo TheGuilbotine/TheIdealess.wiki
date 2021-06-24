@@ -47,7 +47,7 @@ As an **unauthorized user**, I want to be able to create an account via a signup
     > No, there will not be a need for a confirmation email 📬 .
 
 11. **What routes should we use for sign up?**
-    > The route /register will be used for sign up.
+    > The route `/register` will be used for sign up.
 
 ### Acceptance Criteria ✅ 
 
@@ -163,13 +163,13 @@ As a **logged-in user**, I want to be able to end my session and log out of my a
 
 ### Questions❓ 
 1. **How do I logout as a logged-in user?**
-    > User will click ‘Logout’ button
+    > User will click `Logout` button
 
 2. **Where will the user be redirected after logging out?**
-    > User will be redirected to the homepage at the ‘/‘ route
+    > User will be redirected to the homepage at the `/` route
 
 3. **What happens if user tries to navigate back after logging out?**
-    > User will be redirected to the homepage at the ‘/‘ route or user will be redirected to the ‘/login’ route
+    > User will be redirected to the homepage at the `/` route or user will be redirected to the `/login` route
 
 ### Acceptance Criteria ✅ 
 #### Given that I am a _Logged-in_ User:
