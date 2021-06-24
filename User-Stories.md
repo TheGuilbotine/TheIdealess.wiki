@@ -101,7 +101,7 @@ As a **Demo User**, I would like to have partial access in order to see if **Wha
     **Then** I will be logged into a pre-seeded account and have partial access to the **WhatsNext** website.
 
 ## Login
-As a **use**, I want to be able to create tasks and lists so that I can keep track of things I want to accomplish.
+As a **user**, I want to be able to create tasks and lists so that I can keep track of things I want to accomplish.
 
 ### Questions❓ 
 1. **Will the user enter a username or an email address to login?**
@@ -117,10 +117,10 @@ As a **use**, I want to be able to create tasks and lists so that I can keep tra
     > Not yet -- maybe in a future story
 
 5. **What happens if the user doesn't exist yet?**
-    > Display the message Invalid Login 😿  please try again.
+    > Display the message Invalid Login 😿 please try again.
 
 6. **What happens if the user enters the wrong password?**
-    > Display the message Invalid Login 😿  please try again.
+    > Display the message Invalid Login 😿 please try again.
 
 7. **Should this story include allowing a user to reset their password?**
     > Not yet -- maybe in a future story
@@ -159,20 +159,22 @@ As a **use**, I want to be able to create tasks and lists so that I can keep tra
 
 
 ## Logout
-As a **logged-in user**...
+As a **logged-in user**, I want to be able to end my session and log out of my account to protect my privacy and information when I am not using the application. 
 
 ### Questions❓ 
 1. **How do I logout as a logged-in user?**
-    > 
+    > User will click ‘Logout’ button
 
 2. **Where will the user be redirected after logging out?**
-    > 
+    > User will be redirected to the homepage at the ‘/‘ route
+
+3. **Will the users login be remembered?**
+    > Not yet —- maybe in future story
 
 ### Acceptance Criteria ✅ 
 #### Given that I am a _Logged-in_ User:
-1. **When** 
-
-    **Then** 
+1. **When** I click the ‘Logout’ button
+    **Then** I will be redirected to the homepage at the ‘/‘ route
 
 ## Account
 As a **logged-in user**, I want to be able to interact and manipulate my account settings as well as my list and task. 
