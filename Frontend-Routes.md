@@ -1,8 +1,8 @@
 # User-facing routes
 
-# `/register`
+## `/register`
 
-## Sign up page
+# Sign up page
 
 This page displays a sign-up form.
 
