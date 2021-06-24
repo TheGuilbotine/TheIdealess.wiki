@@ -168,8 +168,8 @@ As a **logged-in user**, I want to be able to end my session and log out of my a
 2. **Where will the user be redirected after logging out?**
     > User will be redirected to the homepage at the ‘/‘ route
 
-3. **Will the users login be remembered?**
-    > Not yet —- maybe in future story
+3. **What happens if user tries to navigate back after logging out?**
+    > User will be redirected to the homepage at the ‘/‘ route or user will be redirected to the ‘/login’ route
 
 ### Acceptance Criteria ✅ 
 #### Given that I am a _Logged-in_ User:
