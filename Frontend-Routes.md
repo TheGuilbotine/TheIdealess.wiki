@@ -6,5 +6,6 @@
 
 This page displays a sign-up form.
 
-> `GET /register`
-> `POST /register`
+`GET /register`
+
+`POST /register`
