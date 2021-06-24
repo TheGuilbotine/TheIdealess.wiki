@@ -174,6 +174,7 @@ As a **logged-in user**, I want to be able to end my session and log out of my a
 ### Acceptance Criteria ✅ 
 #### Given that I am a _Logged-in_ User:
 1. **When** I click the `Logout` button
+
     **Then** I will be redirected to the homepage at the `/` route
 
 ## Account
