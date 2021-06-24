@@ -13,7 +13,7 @@
 
 ## Sign Up
 
-As an unauthorized user, I want to be able to create an account via a signup form to have full access to all the features of **WhatsNext**.
+As an _unauthorized user_, I want to be able to create an account via a signup form to have full access to all the features of **WhatsNext**.
 
 ### Questions❓ 
 1. **What will be required to sign up?**
@@ -53,11 +53,13 @@ As an unauthorized user, I want to be able to create an account via a signup for
 
 #### Given that I am a user who has not signed up:
 
-1. **When** I am at the route `/signup`
-    > **Then** there will be a sign-up form with the fields _First Name_, _Last Name_, _Email Address_, _Password_, and _Confirm Password_.
+1. **When** I am at the route `/signup`  
+
+    **Then** there will be a sign-up form with the fields _First Name_, _Last Name_, _Email Address_, _Password_, and _Confirm Password_.
 
 2. **When** I submit and fill out the form with an email or username that already exists
-    > **Then** an error message will display above the form in red that the email and/or username is already in use.
+
+    **Then** an error message will display above the form in red that the email and/or username is already in use.
 
 3. **When** I submit and fill out the form with a password doesn't match the confirm password or if it is shorter than 8 characters and without one lowercase/uppercase alpha character, number, and symbol
     > **Then** an error message will display above the form in red, stating that the password is incorrect or not matching the confirmed password.
@@ -76,20 +78,24 @@ As an unauthorized user, I want to be able to create an account via a signup for
 
 ## Demo User
 
-As a demo user, I want to be able to use a demo login so that I can see if *WhatsNext* fits my needs.  
-> simulate create / edit task / list
+As a _Demo User_, I would like to have partial access in order to see if **WhatsNext** fits my needs and to quickly test all of the basic features.
 
 ### Questions❓ 
-> **What can a demo user do?**
+1. **What can a demo user do?**
+    > A _Demo User_ will have partial access to the website. They will be able to add tasks, create lists, and view user created lists.
 
-> **Does a demo user have to sign up?**
+2. **Does a demo user have to sign up?**
+    > No, a _Demo User_ will not have to sign up. 
 
-> **What is the goal of setting up a demo user feature?**
+3. **What is the goal of setting up a demo user feature?**
+    > To enable a _Demo User_ the ability to test and experience all of the features of **WhatsNext**. 
 
 ### Acceptance Criteria ✅ 
-> Given the I am a Demo User
-When
-Then
+#### Given that I am a _Demo User_:
+
+1. **When** I push the `Submit` button
+
+    **Then** I will be logged into a pre-seeded account and have partial access to the **WhatsNext** website.
 
 ## Login
 As a user, I want to be able to create tasks and lists so that I can keep track of things I want to accomplish.
