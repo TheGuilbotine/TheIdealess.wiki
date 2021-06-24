@@ -77,6 +77,28 @@ __taskTypeId__ FK Yes references TaskTypes(id)
 belongsTo Lists
 belongsTo TaskTypes
 
+
+## Tags
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | not null, PK |
+| name | string | not null |
+| value | string | not null |
+| taskId | integer | not null, FK |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
+
+**Indexes**
+__Tags__ PK Yes, Unique Yes
+
+**Constraints**
+__taskID__ FK Yes references Tasks(id)
+
+**Sequelize Associations**
+belongsTo Tasks
+
+
+NOTES:
 ---------------------------------------------------------------------------------------
 //// -- LEVEL 1
 //// -- Tables and References
