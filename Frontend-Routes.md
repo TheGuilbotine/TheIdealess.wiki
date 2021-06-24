@@ -18,4 +18,12 @@ This page displays a demo for the app.
 
 *  `GET /demo`
 
-*  `POST /register`
+## `/login`
+
+### Log in page
+
+This page displays a log-in form.
+
+*  `GET /login`
+
+*  `POST /login`
