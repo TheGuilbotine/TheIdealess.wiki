@@ -104,8 +104,8 @@ As a **Demo User**, I would like to have partial access in order to see if **Wha
 As a **user**, I want to be able to create tasks and lists so that I can keep track of things I want to accomplish.
 
 ### Questions❓ 
-1. **Will the user enter a username or an email address to login?**
-    > User will login via email and password
+1. **Will the user enter a username or an email address to log in?**
+    > User will log in via email and password
 
 2. **What routes should we use for login?**
     > User will login via `/login` route
@@ -173,9 +173,14 @@ As a **logged-in user**, I want to be able to end my session and log out of my a
 
 ### Acceptance Criteria ✅ 
 #### Given that I am a _Logged-in_ User:
-1. **When** I click the `Logout` button
+1. **When** I am viewing any page
 
-    **Then** I will be redirected to the homepage at the `/` route
+    **Then** I will be able to locate the logout button in the navigation bar.
+
+**When** I click the `Logout` button
+
+    **Then** I will be logged out of my account and redirected to the homepage at the `/` route.
+
 
 ## Account
 As a **logged-in user**, I want to be able to interact and manipulate my account settings as well as my list and task. 
