@@ -4,9 +4,9 @@ A clone of Remember the Milk except with a theme of travel.
 List of technologies used in this project
 [Technologies](https://github.com/TheGuilbotine/TheIdealess/wiki/Technologies)
 
-## MVP Features
+## MVP Feature List
 List of minimal viable product features
-[Minimal Viable Products](https://github.com/TheGuilbotine/TheIdealess/wiki/Minimal-Viable-Project)
+[MVP Feature List](https://github.com/TheGuilbotine/TheIdealess/wiki/Minimal-Viable-Project)
 
 ## User Stories
 List of user stories for each feature and their respective acceptance criteria
