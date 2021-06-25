@@ -61,7 +61,7 @@ As an **unauthorized user**, I want to be able to create an account via a signup
 | **When** | I enter valid inputs for all of the required fields |
 | **And** | I submit the form |
 | **Then** | the new user account will be created |
-| **And** | the user will be redirected to the users dashboard `/:username` route |
+| **And** | the user will be redirected to the users dashboard `/account` route |
 ##### Failure 1
 | Scenario | User enters existing email/username |
 | --- | :--- |
@@ -119,7 +119,7 @@ As a **user**, I want to be able to create tasks and lists so that I can keep tr
     > User will login via `/login` route
 
 3. **Where should the user be redirected after login?**
-    > User will be redirected to the user `/username` homepage
+    > User will be redirected to the user `/account` homepage
 
 4. **Will we allow OAuth authentication via a third party?**
     > Not yet -- maybe in a future story
@@ -188,7 +188,7 @@ As a **logged-in user**, I want to be able to interact and manipulate my account
 
 ### Questions❓ 
 1. **What will be the route for this page?** 
-    > `/:username`
+    > `/account`
 
 2. **Does the user have to be logged in to see this page?**
     > Yes, Demo users will see a mock-up dashboard.
@@ -318,7 +318,7 @@ As a **logged-in** user, I want to be able to make and view tasks on lists, so t
 
 ### Questions❓ 
 1. **What will be the route for this page?**
-    > This page will be found at either `/:username` or another fun path name TBD.
+    > This page will be found at either `/account` or another fun path name TBD.
 
 2. **Can a user view all of their Tasks without them being sorted into individual Lists?**
     > Yes, a user will be able to see a main list with all incomplete tasks
