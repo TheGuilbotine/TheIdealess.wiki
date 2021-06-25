@@ -299,15 +299,13 @@ As a **user**, I want to be able to search for other lists so I cannot be a bori
     > The search bar will allow users to search other lists \ tasks by keyword which will return lists \ tasks that have similar tags on them. 
 
 ### Acceptance Criteria ✅ 
-#### Given that I'm a _logged-in_ user:
-1. **When**: I will be able to find a search bar located at the top at my dashboard. 
-
-    **Then**: I will be able to search for other tasks \ lists via keywords. 
-
-#### Given that I'm a _logged-out_ user:
-1. **When**: I will only be able to search lists and tasks in a demo capacity, the results will be limited to the top 5 results. 
-
-    **Then**: I will covey the ability to see more lists and tasks to decide what's next for my weekend. 
+#### Given that I'm a _logged-in_ and/or _logged-out_ user:
+| Scenario: | Logged in User can search |
+| --- | :--- |
+| **When** | I click into the search bar |
+| **And** | I will be able to see <ul><li>`Tasks`</li><li>`Lists`</li><li>with keywords</li><ul> |
+| **Then** | I will hit enter |
+| **And** | Be sent to another page with pertinent search results |
 
 ## Tasks
 As a **logged-in** user, I want to be able to make and view tasks on lists, so that I can have reminders and suggestions for travel plans, preparation and enjoyment.
@@ -357,58 +355,46 @@ As a **logged-in** user, I want to be able to make and view tasks on lists, so t
 
 ### Acceptance Criteria ✅ 
 #### Given that I'm a _logged-in_ user:
-1. **When** I try to access the `Tasks` page
+* And I'm at the dashboard
+##### Success 1
+| Scenario: | User can add a task |
+| --- | :--- |
+| **When** | I press the `Create a Task` |
+| **And** | I will see a form with the fields: <br><ul><li>title/name</li><li>note/text</li><li>optional due date</li></ul> |
+| **And** | I fill the required optional fields |
+| **And** | I click `Add this Task` button |
+| **Or** | I click out of the text field |
+| **Then** | The task will be added to the list dynamically |
 
-    **Then** I will be sent to the `/dashboard` path with AJAX.
+##### Success 2
+| Scenario: | User can delete a task |
+| --- | :--- |
+| **When** | I press the `Delete` button on a `Task` |
+| **Then** | The `Task` will be deleted dynamically |
 
-2. **When** I click on a list to view the `Tasks` on that list
+##### Success 3
+| Scenario: | User can edit a task |
+| --- | :--- |
+| **When** | I press the `Edit` button on a `Task` |
+| **Then** | The task will become highlighted |
+| **And** | Change the text |
+| **And** | I press `Enter` or `Finish` |
+| **Or** | I click out of the text field |
+| **Then** | the `Task` will be edited dynamically |
 
-    **Then** I will see that list and its contents.
+##### Success 4
+| Scenario: | User can select a task |
+| --- | :--- |
+| **When** | I select a `Task` |
+| **Then** | I will see the task's contents: <br><ul><li>title/name</li><li>note/text</li><li>optional due date</li><li>created day</li></ul> |
 
-3. **When** I click on a `Task`
+##### Failure 1
+| Scenario: | User cannot add a blank task |
+| --- | :--- |
+| **When** | I have not filled all required fields |
+| **And** | I try to click `Add this Task` |
+| **Then** | I cannot because the button does not exist |
 
-    **Then** I will be redirected to `/dashboard` with AJAX.
-
-4. **When** I click on `Add Task` and start typing in the text field
-
-    **Then** The `Add this Task` button will appear and become clickable.
-
-5. **When** I attempt to add a blank Task
-
-    **Then** The `Add this Task` button will still be disabled.
-
-6. **When** I click on a Task to edit it
-
-    **Then** The task becomes highlighted.
-
-7. **When** I click on a Task to edit it
-
-    **Then** a select list comes up to choose delete, edit, mark complete? Choosing edit a text field then comes up with the ability to alter text.
-
-8. **When** I want to save my Task edit, I click out of the text box containing the Task name
-
-    **Then** my edit automatically saves.
-
-9. **When** I want to delete a Task, I click on the Task and click the Delete button from the potential select field
-
-    **Then** I am asked to confirm before the task is deleted
-
-10. **When** I wish to see my incomplete Tasks, and I click on the `Incomplete Tasks` tab
-
-    **Then** I can see my incomplete Tasks.
-
-11. **When** I wish to see completed Tasks, and I click on the `Completed Tasks` tab
-
-    **Then** I can see my completed Tasks.
-
-12. **When** I want to see all of my Tasks at once, and I click `All Tasks`
-
-    **Then** I will see all of my Tasks, in one long unordered list of Tasks.
-
-#### Given that I'm a _logged-out_ user:
-1. **When** I try to access the Tasks page
-
-   **Then** I will be redirected to the `/` path.
 
 ## Bonuses
 ### Questions❓ 
