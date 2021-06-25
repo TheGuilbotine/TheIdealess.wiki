@@ -1,15 +1,18 @@
-| Contents |
+# User Stories
+**User Stories** demonstrate the functionality of a feature from the perspective of a user, while the **Acceptance Criteria** defines our boundaries for each one.
+
+| User Stories |
 | ----- |
-| [Sign Up](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#sign-up) | 
-| [Demo User](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#demo-user) |
-| [Login](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#login) |
-| [Logout](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#logout) |
-| [Account](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#account) |
-| [Lists](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#lists) |
-| [List Summary](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#list-summary) |
-| [Search](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#search-) |
-| [Tasks](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#tasks) |
-| [Bonuses](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#bonuses) |
+| 1. [Sign Up](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#sign-up) | 
+| 2. [Demo User](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#demo-user) |
+| 3. [Login](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#login) |
+| 4. [Logout](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#logout) |
+| 5. [Account](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#account) |
+| 6. [Lists](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#lists) |
+| 7. [List Summary](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#list-summary) |
+| 8. [Search](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#search-) |
+| 9. [Tasks](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#tasks) |
+| 10. [Bonuses](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#bonuses) |
 
 ## Sign Up
 
