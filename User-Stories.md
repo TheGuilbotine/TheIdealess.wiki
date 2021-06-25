@@ -348,7 +348,7 @@ As a **logged-in** user, I want to be able to make and view tasks on lists, so t
     > The Task will be highlighted once selected.
 
 7. **How will a user mark a Task as complete**
-    > TBD, but perhaps there will be a select dropdown beside the task that has options to delete, edit, mark as complete. Then the task can be scratched out, crossed out, or some type of CSS property can be applied to the completed task. Alternatively, the task can be removed and sent to a completed list.
+    > There will be beside the task, that will include delete, edit, mark as complete. Then the task can be scratched out, crossed out, or some type of CSS property can be applied to the completed task. Alternatively, the task can be removed and sent to a completed list.
 
 8. **Will a user be able to add Notes to a Task?**
     > If implementation is not too difficult yes, the user will be able to add notes to each task.
@@ -357,10 +357,10 @@ As a **logged-in** user, I want to be able to make and view tasks on lists, so t
     > Perhaps, but for now the user can just write the text of the due date. Potential later features can have this.
 
 10. **Can a user edit a Task name?**
-    > Yes, a user can edit a task via an edit button or drop down select. Depending on which route we use.
+    > Yes, a user can edit a task via an edit button.
 
 11. **Can a user delete a Task?**
-    > Yes, a user can delete a task via an edit button or drop down select. Depending on which route we use.
+    > Yes, a user can delete a task via an edit button.
 
 12. **Can a user recover a deleted Task?**
     > Yes, deleted Tasks will go to a deleted tasks list. Maybe for a later feature.
