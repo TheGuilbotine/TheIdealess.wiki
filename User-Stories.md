@@ -3,7 +3,7 @@
 
 | User Stories |
 | ----- |
-| 1. [Sign Up](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#sign-up) | 
+| 1. [Sign Up](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#sign-up-%EF%B8%8F) | 
 | 2. [Demo User](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#demo-user) |
 | 3. [Login](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#login) |
 | 4. [Logout](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#logout) |
