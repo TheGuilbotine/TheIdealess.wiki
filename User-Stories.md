@@ -293,6 +293,28 @@ As a **logged-in** user, I want to be able to make a list of tasks, so that I ca
     > There will be a `Yet to be assigned` list that unassigned tasks will be set to as default.
 
 ### Acceptance Criteria ✅ 
+#### Given that I'm logged in:
+* And I'm at the dashboard
+##### Success 1
+| Scenario: | User can add a task |
+| --- | :--- |
+| **When** | I press the `Create a List` |
+| **Then** | I will see a form with the fields: <br><ul><li>title/name</li><li>description</li></ul> |
+
+##### Success 2
+| Scenario: | User can delete a task |
+| --- | :--- |
+| **When** | I press the `Delete` button on a `List` |
+| **Then** | the `List` will be deleted dynamically |
+
+##### Success 3
+| Scenario: | User can edit a task |
+| --- | :--- |
+| **When** | I press the `Edit` button on a `List` |
+| **And** | Change the text |
+| **And** | I press `Enter` or `Finish` |
+| **Then** | the `List` will be edited dynamically |
+
 #### Given that I'm a _logged-in_ user:
 1. **When** I am on my homepage, I can click the "Create a List" button to create a new task list.
 
