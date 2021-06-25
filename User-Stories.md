@@ -53,24 +53,36 @@ As an **unauthorized user**, I want to be able to create an account via a signup
     > The route `/register` will be used for sign up.
 
 ### Acceptance Criteria ✅ 
-#### Given that that I am a user who has not signed up: 
+#### Given I am at a sign up form
+* with all these mandatory fields: _First Name_, _Last Name_, _Email Address_, _Password_, and _Confirm Password_
 ##### Success
 | Scenario: | User enters valid data |
 | --- | :--- |
-| **When** | I am at the route `/register` |
-| **Then** | there will be a sign-up form with the _required_ fields _First Name_, _Last Name_, _Email Address_, _Password_, and _Confirm Password_ |
-| **When** | I submit and fill out the form with valid fields |
-| **Then** | the new user account will be created and the user will be redirected to the users dashboard `/:username` route |
+| **When** | I enter valid inputs for all of the required fields |
+| **And** | I submit the form |
+| **Then** | the new user account will be created |
+| **And** | the user will be redirected to the users dashboard `/:username` route |
 ##### Failure 1
 | Scenario | User enters existing email/username |
 | --- | :--- |
-| **When** | I fill out the form, and then submit with an existing email or username |
-| **Then** | the user will be prompted with an error message stating that the username and/or email is already in use, and the invalid input will be highlighted with css |
+| **When** | I fill out all form fields |
+| **And** | I enter an existing email or username |
+| **And** | I submit the form |
+| **Then** | an error message should appear _"email or username field is already in use"_ |
 ##### Failure 2
 | Scenario | User enters non-matching passwords|
 | --- | :--- |
-| **When** | I submit and fill out the form with a password that doesn't match the confirm password or that it is shorter than 8 characters and without one lowercase/uppercase alpha character, number, and symbol |
-| **Then** | an error message will display above the form in red, stating that the password is incorrect or not matching the confirmed password |
+| **When** | I fill out all form fields |
+| **And** | I enter a password doesn't match the confirm password |
+| **And** | I submit the form |
+| **Then** | an error message should appear _"password field is not matching"_ |
+
+##### Failure 3
+| Scenario | User enters a weak password |
+| --- | :--- |
+| **When** | I fill out all form fields |
+| **And** | I enter a password that doesn't meet the criteria: 1. shorter than 8 characters, 2. without one lowercase/uppercase alpha character, 3. number, and 4. symbol, and submit the form |
+| **Then** | an error message should appear _"password is not strong because of certain criteria"_ |
 
 ## Demo User
 
