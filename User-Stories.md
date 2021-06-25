@@ -76,7 +76,6 @@ As an **unauthorized user**, I want to be able to create an account via a signup
 | **And** | I enter a password doesn't match the confirm password |
 | **And** | I submit the form |
 | **Then** | an error message should appear _"password field is not matching"_ |
-
 ##### Failure 3
 | Scenario | User enters a weak password |
 | --- | :--- |
@@ -99,11 +98,14 @@ As a **Demo User**, I would like to have full access in order to see if **WhatsN
     > To enable a _Demo User_ the ability to test and experience all of the features of **WhatsNext**. 
 
 ### Acceptance Criteria ✅ 
-#### Given that I am a _Demo User_:
-
-1. **When** I push the `Submit` button
-
-    **Then** I will be logged into a pre-seeded account and have full access to the **WhatsNext** website.
+#### Given that I am at the home page
+##### Success
+| Scenario: | User signs in as Guest |
+| --- | :--- |
+| **When** | I press the `Sign in as guest` button |
+| **Then** | I will log in to a pre-seeded account |
+| **And** | I will be redirected to the users dashboard |
+| **And** | I will have full access to all features |
 
 ## Login
 As a **user**, I want to be able to create tasks and lists so that I can keep track of things I want to accomplish.
@@ -133,9 +135,31 @@ As a **user**, I want to be able to create tasks and lists so that I can keep tr
 8. **Should logging in use session-based or use token-based authentication?**
     > We will use session-based auth for now.
 
-
 ### Acceptance Criteria ✅ 
-#### Given that I'm a logged-out user:
+#### Given that I'm at the login page:
+* with the mandatory fields: _Email Address_ and _Password_
+##### Success
+| Scenario: | User enters a valid username and password |
+| --- | :--- |
+| **When** | I enter valid inputs |
+| **And** | I submit the form |
+| **Then** | I will be redirected to the users dashboard |
+##### Failure 1
+| Scenario | User enters invalid email/username combination |
+| --- | :--- |
+| **When** | I fill out the form fields |
+| **And** | I enter an invalid username and/or password |
+| **And** | I submit the form |
+| **Then** | an error message should appear _"Invalid Login. Please Try Again."_ |
+##### Failure 2
+| Scenario | User enters a non-existent username/email |
+| --- | :--- |
+| **When** | I fill out the form fields |
+| **And** | I enter an invalid username and/or password |
+| **And** | I submit the form |
+| **Then** | an error message should appear _"Invalid Login. Please Try Again."_ |
+
+
 1. **When** I'm on the /login route
 
     **Then** there will be a login form with an email and password field and a `Login` button to submit the form.
