@@ -1,4 +1,4 @@
-# User Stories
+# User Stories 📚 
 **User Stories** demonstrate the functionality of a feature from the perspective of a user, while the **Acceptance Criteria** defines our boundaries for each one.
 
 | User Stories |
@@ -14,7 +14,7 @@
 | 9. [Tasks](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#tasks) |
 | 10. [Bonuses](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#bonuses) |
 
-## Sign Up
+## Sign Up 🖌️ 
 
 As an **unauthorized user**, I want to be able to create an account via a signup form to have full access to all the features of **WhatsNext**.
 
@@ -46,8 +46,8 @@ As an **unauthorized user**, I want to be able to create an account via a signup
 9. **Are we allowing sign up via OAuth?**
     > No, OAuth will not be required for sign up. We will be using Session Storage Authentication. We will also be suing csurf protection.
 
-10. **Do we need a confirmation email 📬 ?**
-    > No, there will not be a need for a confirmation email 📭 .
+10. **Do we need a confirmation email?**
+    > No, there will not be a need for a confirmation email.
 
 11. **What routes should we use for sign up?**
     > The route `/register` will be used for sign up.
@@ -84,7 +84,7 @@ As an **unauthorized user**, I want to be able to create an account via a signup
 | **And** | I submit the form |
 | **Then** | an error message should appear _"password is not strong because of certain criteria"_ |
 
-## Demo User
+## Demo User 👤 
 
 As a **Demo User**, I would like to have full access in order to see if **WhatsNext** fits my needs and to quickly test all of the features.
 
@@ -108,7 +108,7 @@ As a **Demo User**, I would like to have full access in order to see if **WhatsN
 | **And** | I will be redirected to the users dashboard |
 | **And** | I will have full access to all features |
 
-## Login
+## Login 🔑 
 As a **user**, I want to be able to create tasks and lists so that I can keep track of things I want to accomplish.
 
 ### Questions❓ 
@@ -125,10 +125,10 @@ As a **user**, I want to be able to create tasks and lists so that I can keep tr
     > Not yet -- maybe in a future story
 
 5. **What happens if the user doesn't exist yet?**
-    > Display the message Invalid Login 😿 please try again.
+    > Display the message Invalid Login please try again.
 
 6. **What happens if the user enters the wrong password?**
-    > Display the message Invalid Login 😿 please try again.
+    > Display the message Invalid Login please try again.
 
 7. **Should this story include allowing a user to reset their password?**
     > Not yet -- maybe in a future story
@@ -160,7 +160,7 @@ As a **user**, I want to be able to create tasks and lists so that I can keep tr
 | **And** | I submit the form |
 | **Then** | an error message should appear _"Invalid Login. Please Try Again."_ |
 
-## Logout
+## Logout 
 As a **logged-in user**, I want to be able to end my session and log out of my account to protect my privacy and information when I am not using the application. 
 
 ### Questions❓ 
@@ -183,7 +183,7 @@ As a **logged-in user**, I want to be able to end my session and log out of my a
 | **Then** | I will be logged out |
 | **And** | I will be redirected to the homepage |
 
-## Account
+## Account 👤 
 As a **logged-in user**, I want to be able to interact and manipulate my account settings as well as my lists and tasks. 
 
 ### Questions❓ 
@@ -274,7 +274,7 @@ As a **logged-in** user, I want to be able to make a list of tasks, so that I ca
 | **And** | I press `Enter` or `Finish` |
 | **Then** | the `List` will be edited dynamically |
 
-## List Summary
+## List Summary 📔 
 As a **logged-in user**, I want to be able to look at a summary of my complete/incomplete tasks so that I can keep track of planning, prep, and enjoyment of my travel.
 
 ### Questions❓ 
@@ -313,7 +313,7 @@ As a **user**, I want to be able to search for other lists so I cannot be a bori
 | **Then** | I will hit enter |
 | **And** | Be sent to another page with pertinent search results |
 
-## Tasks
+## Tasks 💼 
 As a **logged-in** user, I want to be able to make and view tasks on lists, so that I can have reminders and suggestions for travel plans, preparation and enjoyment.
 
 ### Questions❓ 
@@ -402,6 +402,6 @@ As a **logged-in** user, I want to be able to make and view tasks on lists, so t
 | **Then** | I cannot because the button does not exist |
 
 
-## Bonuses
+## Bonuses 🏆 
 ### Questions❓ 
 ### Acceptance Criteria ✅ 
