@@ -80,7 +80,8 @@ As an **unauthorized user**, I want to be able to create an account via a signup
 | Scenario | User enters a weak password |
 | --- | :--- |
 | **When** | I fill out all form fields |
-| **And** | I enter a password that doesn't meet the criteria, at least: </br><ul><li>8 characters long</li><li>one lowercase and uppercase alpha character</li><li>one number</li><li>one symbol, and submit the form</li> |
+| **And** | I enter a password that doesn't meet the criteria, at least: </br><ul><li>8 characters long</li><li>one lowercase and uppercase alpha character</li><li>one number</li><li>one symbol</li> |
+| **And** | I submit the form |
 | **Then** | an error message should appear _"password is not strong because of certain criteria"_ |
 
 ## Demo User
