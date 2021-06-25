@@ -186,7 +186,6 @@ As a **user**, I want to be able to create tasks and lists so that I can keep tr
 
     **Then** Display homepage with log up, sign in, or demo user capabilities.
 
-
 ## Logout
 As a **logged-in user**, I want to be able to end my session and log out of my account to protect my privacy and information when I am not using the application. 
 
@@ -201,6 +200,14 @@ As a **logged-in user**, I want to be able to end my session and log out of my a
     > User will be redirected to the `/login` route
 
 ### Acceptance Criteria ✅ 
+#### Given that I'm logged in:
+##### Success
+| Scenario: | User is able to log out on any page |
+| --- | :--- |
+| **When** | I navigate to any page |
+| **And** | I press the `Logout` button |
+| **Then** | I will be redirected to the homepage |
+
 #### Given that I am a _Logged-in_ User:
 1. **When** I am viewing any page
 
@@ -240,6 +247,22 @@ As a **logged-in user**, I want to be able to interact and manipulate my account
     > TBD - Yes! Users will be able to navigate to their 
 
 ### Acceptance Criteria ✅ 
+#### Given that I'm logged out:
+##### Success
+| Scenario: | Logged out User will see login page |
+| --- | :--- |
+| **When** | I navigate to any page |
+| **Then** | I will see the `Login` |
+| **And** | I will be able to login |
+
+#### Given that I'm logged in:
+##### Success
+| Scenario: | Logged in User will use features |
+| --- | :--- |
+| **When** | I navigate to any page |
+| **Then** | I will be in the dashboard |
+| **And** | I will be able to use the features |
+
 #### Given that I'm a _logged-out_ user:
 1. **When** the landing page is displayed it gives a brief description of the app.
     
