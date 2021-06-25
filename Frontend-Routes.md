@@ -39,5 +39,5 @@ This page will display the logged-in user's home page.
 
 
 ## Bonus
-*  `GET /username/search/taskTypeId` <- discuss, search functionality 
+*  `GET /username/search/taskTypeId`
 
