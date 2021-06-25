@@ -16,10 +16,10 @@ List of user stories for each feature and their respective acceptance criteria
 Schema of the PostgreSQL database
 [Database Schema](https://github.com/TheGuilbotine/TheIdealess/wiki/DB-Schema)
 
-## API routes
-that return JSON and that will be used by the frontend routes for accessing the database from the backend
-Link: api-documentation
+## API Documentation
+Documentation of API routes used for AJAX requests that return JSON objects from the database
+[Api Documentation]((https://github.com/TheGuilbotine/TheIdealess/wiki/Api-Documentation)
 
 ## Frontend Routes
 Routes that return an HTML page that the user can interact with
-Link: frontend-routes
+[Frontend Routes]((https://github.com/TheGuilbotine/TheIdealess/wiki/Frontend-Routes)
