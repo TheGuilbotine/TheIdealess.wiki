@@ -43,6 +43,16 @@ This page will display the logged-in user's account page.
 
 *  `GET /account`
 
+## `/users`
+
+This will return lists to your account page from the search text field
+
+* `POST /users/:id/lists`
+
+This will return tasks to your account page from the search text field
+
+* `POST /users/:id/tasks`
+
 
 ## Bonus
 *  `GET /username/search/taskTypeId`
