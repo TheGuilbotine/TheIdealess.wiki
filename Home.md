@@ -18,8 +18,8 @@ Schema of the PostgreSQL database
 
 ## API Documentation
 Documentation of API routes used for AJAX requests that return JSON objects from the database
-[Api Documentation]((https://github.com/TheGuilbotine/TheIdealess/wiki/Api-Documentation)
+[Api Documentation](https://github.com/TheGuilbotine/TheIdealess/wiki/Api-Documentation)
 
 ## Frontend Routes
 Routes that return an HTML page that the user can interact with
-[Frontend Routes]((https://github.com/TheGuilbotine/TheIdealess/wiki/Frontend-Routes)
+[Frontend Routes](https://github.com/TheGuilbotine/TheIdealess/wiki/Frontend-Routes)
