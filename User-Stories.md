@@ -179,7 +179,8 @@ As a **logged-in user**, I want to be able to end my session and log out of my a
 | --- | :--- |
 | **When** | I navigate to any page |
 | **And** | I press the `Logout` button |
-| **Then** | I will be redirected to the homepage |
+| **Then** | I will be logged out |
+| **And** | I will be redirected to the homepage |
 
 ## Account
 As a **logged-in user**, I want to be able to interact and manipulate my account settings as well as my lists and tasks. 
@@ -192,10 +193,10 @@ As a **logged-in user**, I want to be able to interact and manipulate my account
     > Yes, Demo users will see a mock-up dashboard.
 
 3. **Where will the user access this page?**
-    > By an icon located somewhere at the top of the page. It will persist across all pages.
+    > With an icon located somewhere at the top of the page. It will persist across all pages.
 
 4. **What will the account page be called?**
-    > My Map **TBD**
+    > The account page will be called `Settings`.
 
 5. **What will the user be able to do on the Account page?**
     > Users will be able to view their tasks / lists and manipulate them. 
@@ -204,27 +205,31 @@ As a **logged-in user**, I want to be able to interact and manipulate my account
     > Yes! there will be a small settings pop-up where usernames can be edited. 
 
 7. **Will users be able to change their password here?**
-    > Yes! Users will be able to change their passwords, email addresses will not be allowed to be changed. 
+    > No, they will not be able to change them. In the future users will be able to change them.
 
 8. **Will users be able to navigate to their Rewards page from here?**
     > TBD - Yes! Users will be able to navigate to their 
 
 ### Acceptance Criteria ✅ 
-#### Given that I'm logged out:
-##### Success
-| Scenario: | Logged out User will see login page |
-| --- | :--- |
-| **When** | I navigate to any page |
-| **Then** | I will see the `Login` |
-| **And** | I will be able to login |
-
 #### Given that I'm logged in:
 ##### Success
-| Scenario: | Logged in User will use features |
+| Scenario: | Logged in User will have access to features on Dashboard |
+| --- | :--- |
+| **When** | I navigate to my dashboard |
+| **Then** | I can see add, edit, delete buttons for `Lists` |
+
+##### Failure
+| Scenario: | User can't add, edit, or delete `List` or `Task` that are not owned |
+| --- | :--- |
+| **When** | I navigate to another profile, `List`, `Task` |
+| **Then** | I will not see any of the buttons: <ul><li>Add</li><li>Edit</li><li>Delete</li></ul> |
+
+#### Given that I'm logged out:
+##### Success
+| Scenario: | Logged out User can't add, edit, or delete `List` or `Task` |
 | --- | :--- |
 | **When** | I navigate to any page |
-| **Then** | I will be in the dashboard |
-| **And** | I will be able to use the features |
+| **Then** | I will see the `Login` or `Signup` in the navbar |
 
 ## Lists📝 
 As a **logged-in** user, I want to be able to make a list of tasks, so that I can have reminders and suggestions for travel plans, preparation and enjoyment.
@@ -249,19 +254,19 @@ As a **logged-in** user, I want to be able to make a list of tasks, so that I ca
 #### Given that I'm logged in:
 * And I'm at the dashboard
 ##### Success 1
-| Scenario: | User can add a task |
+| Scenario: | User can add a `List` |
 | --- | :--- |
 | **When** | I press the `Create a List` |
 | **Then** | I will see a form with the fields: <br><ul><li>title/name</li><li>description</li></ul> |
 
 ##### Success 2
-| Scenario: | User can delete a task |
+| Scenario: | User can delete a `List` |
 | --- | :--- |
 | **When** | I press the `Delete` button on a `List` |
 | **Then** | the `List` will be deleted dynamically |
 
 ##### Success 3
-| Scenario: | User can edit a task |
+| Scenario: | User can edit a `List` |
 | --- | :--- |
 | **When** | I press the `Edit` button on a `List` |
 | **And** | Change the text |
