@@ -26,7 +26,7 @@ As an **unauthorized user**, I want to be able to create an account via a signup
     > Yes, the password will be verified with a confirm password field.
 
 *3. **How long should the user session last?**
-    > A user session will last for 15 minutes.
+    > A user session will last for one week.
 
 4. **What does the User Experience(UX) like? What does the form look like? How simple is it?**
     > The UX will be simple/modern, incorporating blue and orange color scheme with a logo. The form will have the fields: username, password, first name, last name, city, country, confirm password.
