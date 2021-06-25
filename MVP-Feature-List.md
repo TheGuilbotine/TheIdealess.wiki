@@ -9,6 +9,11 @@ Minimal Viable Product Feature List
 3. **Logged out Users** are: 
     * directed to the home page.
 
+## Lists
+1. **Logged in** and **Demo Users** can: 
+    * Create, edit, delete `Lists`.
+    * View all `Tasks` in `List`. 
+
 ## Tasks
 1. **Logged in** and **Demo Users** can: 
     * `Add`, `Edit` e.g. **Mark Complete**, and **Delete** `Tasks`.
@@ -16,25 +21,20 @@ Minimal Viable Product Feature List
     * Add to different `List`.
     * Add comment to `Task`.
 
-## Lists
-1. All **Users** can:
-    * Create, edit, delete `Lists`.
-    * View all `Tasks` in `List`. 
-
 ## Summary List
-1. All **Users** can:
+1. **Logged in** and **Demo Users** can: 
     * View summary `Lists` based on criteria: **Today**, **Tomorrow**, **Complete**, **Incomplete**.
 
 ## Search
-1. All **Users** can: 
+1. **Logged in** and **Demo Users** can:  
     * Find `Lists`, `Tasks`, or `Users` by string matching
     * Find `Lists` and `Tasks` by `Tags`
 
 ## BONUS: Subtasks
-1. All **Users** can: 
+1. **Logged in** and **Demo Users** can:  
     * Add `Subtasks` to each `Task`
 
 ## BONUS: Tags
-1. All **Users** can:
+1. **Logged in** and **Demo Users** can: 
     * Add a variable number of custom `Tags` to each `Task`
     * Search for `Tasks` with specified `Tags`
