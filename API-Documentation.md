@@ -7,7 +7,6 @@ To make a REST API request you may combine a URL with an HTTP method `GET`, `POS
 ## Definite routes we will implement
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
-| `/api/users/:id/lists` | `GET` | request all list collections owned by a specific user|
 | `/api/lists` | `POST` | create a new list |
 | `/api/lists/:id` | `PUT` | edit the list with the id |
 | `/api/lists/:id` | `DELETE` | delete the list with the id |
