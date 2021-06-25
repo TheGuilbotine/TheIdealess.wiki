@@ -4,15 +4,15 @@
 | User Stories |
 | ----- |
 | 1. [Sign Up](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#sign-up-%EF%B8%8F) | 
-| 2. [Demo User](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#demo-user) |
-| 3. [Login](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#login) |
+| 2. [Demo User](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#demo-user-) |
+| 3. [Login](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#login-) |
 | 4. [Logout](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#logout) |
-| 5. [Account](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#account) |
-| 6. [Lists](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#lists) |
-| 7. [List Summary](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#list-summary) |
+| 5. [Account](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#account-) |
+| 6. [Lists](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#lists-) |
+| 7. [List Summary](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#list-summary-) |
 | 8. [Search](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#search-) |
-| 9. [Tasks](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#tasks) |
-| 10. [Bonuses](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#bonuses) |
+| 9. [Tasks](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#tasks-) |
+| 10. [Bonuses](https://github.com/TheGuilbotine/TheIdealess/wiki/User-Stories#bonuses-) |
 
 ## Sign Up 🖌️ 
 
