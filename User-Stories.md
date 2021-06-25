@@ -25,7 +25,7 @@ As an **unauthorized user**, I want to be able to create an account via a signup
 2. **Will we confirm the password during sign-up?**
     > Yes, the password will be verified with a confirm password field.
 
-*3. **How long should the user session last?**
+3. **How long should the user session last?**
     > A user session will last for one week.
 
 4. **What does the User Experience(UX) like? What does the form look like? How simple is it?**
@@ -47,7 +47,7 @@ As an **unauthorized user**, I want to be able to create an account via a signup
     > No, OAuth will not be required for sign up. We will be using Session Storage Authentication. We will also be suing csurf protection.
 
 10. **Do we need a confirmation email 📬 ?**
-    > No, there will not be a need for a confirmation email 📬 .
+    > No, there will not be a need for a confirmation email 📭 .
 
 11. **What routes should we use for sign up?**
     > The route `/register` will be used for sign up.
