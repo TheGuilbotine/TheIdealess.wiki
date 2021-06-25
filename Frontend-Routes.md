@@ -1,5 +1,11 @@
 # User-facing routes
 
+## `/whatsnext` and `/`
+
+### Splash Page
+
+This page shows our logo, description, and developer names. Along with a `sign-up/login`
+
 ## `/register`
 
 ### Sign up page
