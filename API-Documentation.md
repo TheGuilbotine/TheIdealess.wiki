@@ -4,12 +4,12 @@
 
 To make a REST API request you may combine a URL with an HTTP method `GET`, `POST`, `PUT`, or `DELETE`. Logged in users may only `POST`, `PUT`, `DELETE` owned Lists and Tasks, which are dynamically rendered AJAX requests. Any verification will be validated with session authentication.
 
-| Contents |
+| Resources |
 | -------- |
-| [Lists](https://github.com/TheGuilbotine/TheIdealess/wiki/API-Documentation#lists) |
-| [Tasks](https://github.com/TheGuilbotine/TheIdealess/wiki/API-Documentation#tasks) |
-| [Tags](https://github.com/TheGuilbotine/TheIdealess/wiki/API-Documentation#tags) |
-| [Users](https://github.com/TheGuilbotine/TheIdealess/wiki/API-Documentation#users) |
+| 1. [Lists](https://github.com/TheGuilbotine/TheIdealess/wiki/API-Documentation#lists) |
+| 2. [Tasks](https://github.com/TheGuilbotine/TheIdealess/wiki/API-Documentation#tasks) |
+| 3. [Tags](https://github.com/TheGuilbotine/TheIdealess/wiki/API-Documentation#tags) |
+| 4. [Users](https://github.com/TheGuilbotine/TheIdealess/wiki/API-Documentation#users) |
 
 ## Lists
 A logged in user can `GET` any Lists available in the database:
