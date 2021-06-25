@@ -80,7 +80,7 @@ As an **unauthorized user**, I want to be able to create an account via a signup
 | Scenario | User enters a weak password |
 | --- | :--- |
 | **When** | I fill out all form fields |
-| **And** | I enter a password that doesn't meet the criteria: 1. shorter than 8 characters, 2. without one lowercase/uppercase alpha character, 3. number, and 4. symbol, and submit the form |
+| **And** | I enter a password that doesn't meet the criteria, at least: </br><ul><li>8 characters long</li><li>one lowercase and uppercase alpha character</li><li>one number</li><li>one symbol, and submit the form</li> |
 | **Then** | an error message should appear _"password is not strong because of certain criteria"_ |
 
 ## Demo User
@@ -159,33 +159,6 @@ As a **user**, I want to be able to create tasks and lists so that I can keep tr
 | **And** | I submit the form |
 | **Then** | an error message should appear _"Invalid Login. Please Try Again."_ |
 
-
-1. **When** I'm on the /login route
-
-    **Then** there will be a login form with an email and password field and a `Login` button to submit the form.
-
-2. **When** I try to fill out the form with an invalid email and password combination and press Enter or press the `Login` button
-
-    **Then** at the top of the form, I will see a red message Invalid Login :( please try again.
-
-3. **When** I try to fill out the form with an email that doesn't exist in the system and press Enter or press the `Login` button
-
-    **Then** at the top of the form, I will see a red message Invalid Login :( please try again.
-
-4. **When** I try to fill out the form with a valid email and password and press Enter or press the `Login` button
-
-    **Then** I will be redirected to the homepage at the `/` route
-
-#### Given that I am a logged-in user:
-1. **When** I refresh the homepage at the `/:username` route
-
-    **Then** I will still be logged in
-
-#### Given that I am a logged-out user:
-1. **When** I try to navigate to the homepage at the `/` route
-
-    **Then** Display homepage with log up, sign in, or demo user capabilities.
-
 ## Logout
 As a **logged-in user**, I want to be able to end my session and log out of my account to protect my privacy and information when I am not using the application. 
 
@@ -207,16 +180,6 @@ As a **logged-in user**, I want to be able to end my session and log out of my a
 | **When** | I navigate to any page |
 | **And** | I press the `Logout` button |
 | **Then** | I will be redirected to the homepage |
-
-#### Given that I am a _Logged-in_ User:
-1. **When** I am viewing any page
-
-    **Then** I will be able to locate the logout button in the navigation bar.
-
-**When** I click the `Logout` button
-
-    **Then** I will be logged out of my account and redirected to the homepage at the `/` route.
-
 
 ## Account
 As a **logged-in user**, I want to be able to interact and manipulate my account settings as well as my lists and tasks. 
@@ -263,16 +226,6 @@ As a **logged-in user**, I want to be able to interact and manipulate my account
 | **Then** | I will be in the dashboard |
 | **And** | I will be able to use the features |
 
-#### Given that I'm a _logged-out_ user:
-1. **When** the landing page is displayed it gives a brief description of the app.
-    
-    **Then** I will be able to click a log-in button.
-
-#### Given that I'm a _logged-in_ user:
-1. **When** I can view my dashboard.
-
-    **Then** I am able to interact with my tasks and lists. 
-
 ## Lists📝 
 As a **logged-in** user, I want to be able to make a list of tasks, so that I can have reminders and suggestions for travel plans, preparation and enjoyment.
 
@@ -315,19 +268,6 @@ As a **logged-in** user, I want to be able to make a list of tasks, so that I ca
 | **And** | I press `Enter` or `Finish` |
 | **Then** | the `List` will be edited dynamically |
 
-#### Given that I'm a _logged-in_ user:
-1. **When** I am on my homepage, I can click the "Create a List" button to create a new task list.
-
-    **Then** I am redirected and asked to fill out pertinent information, including a title/name for the list and a description for that list.
-
-2. **When** I am reviewing a list, I can delete the task list by using the `Delete this List` button.
-
-    **Then** I am asked to confirm my decision to delete the list to avoid accidental deletion.
-
-3. **When** I select a task by clicking on the task text.
-
-    **Then** I will have a dropdown menu allowing me to move this task to another list.
-
 ## List Summary
 As a **logged-in user**, I want to be able to look at a summary of my complete/incomplete tasks so that I can keep track of planning, prep, and enjoyment of my travel.
 
@@ -337,14 +277,13 @@ As a **logged-in user**, I want to be able to look at a summary of my complete/i
     > Each list should be displayed by name along with a number in red indicating how many tasks are left to be completed on that list.
 
 ### Acceptance Criteria ✅ 
-#### Given that I'm a _logged-in_ user:
-1. **When** I am on my dashboard
-
-    **Then** I will see a list of all of my chores on one part of the page.
-
-2. **When** I look at my lists
-
-    **Then** I will see the name of each list and the number of incomplete tasks associated with that list.
+#### Given that I'm logged in:
+##### Success
+| Scenario: | Logged in User can see the summary |
+| --- | :--- |
+| **When** | I press the `Summary` |
+| **Then** | I will see the summary of the `List` |
+| **And** | I will see the <ul><li> number of complete `Tasks`</li><li>number of incomplete `Tasks`</li><li>other general info</li><ul> |
 
 ## Search 🔍 
 As a **user**, I want to be able to search for other lists so I cannot be a boring square. 
