@@ -20,7 +20,7 @@ This page displays a sign-up form.
 
 ### Demo page
 
-This page displays a demo for the app.
+This page displays the dashboard of a guest user for the app.
 
 *  `GET /demo`
 
@@ -35,13 +35,13 @@ This page displays a log-in form.
 *  `POST /login`
 
 
-## '/username'
+## `/account`
 
 ### Logged in user account page
 
-This page will display the logged-in user's home page. 
+This page will display the logged-in user's account page. 
 
-*  `GET /username`
+*  `GET /account`
 
 
 ## Bonus
