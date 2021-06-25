@@ -258,7 +258,7 @@ As a **logged-in** user, I want to be able to make a list of tasks, so that I ca
     > By using a `Create` button allowing them to create a new list on their dashboard.
 
 2. **What does a list comprise of?**
-    > A list comprised of a name describing what the tasks are based around and the tasks that the user can add.
+    > A list is comprised of a name describing what the tasks are based around and the tasks that the user can add.
 
 3. **Will the user be able to add existing *reminders* to a list?**
     > A user should be able to select a task and move it to a selected list.
@@ -267,7 +267,7 @@ As a **logged-in** user, I want to be able to make a list of tasks, so that I ca
     > Using a `Delete this List` button the user should be able to remove a list from his dashboard.
 
 5. **What if a user creates a *reminder* that is not assigned to a list?**
-    > There will be a `Yet to be assigned` list that unassigned tasks will be set as default.
+    > There will be a `Yet to be assigned` list that unassigned tasks will be set to as default.
 
 ### Acceptance Criteria ✅ 
 #### Given that I'm a _logged-in_ user:
@@ -330,7 +330,7 @@ As a **logged-in** user, I want to be able to make and view tasks on lists, so t
 
 ### Questions❓ 
 1. **What will be the route for this page?**
-    > This page will be found at either /dashboard or another fun path name TBD.
+    > This page will be found at either `/:username` or another fun path name TBD.
 
 2. **Can a user view all of their Tasks without them being sorted into individual Lists?**
     > Yes, a user will be able to see a main list with all incomplete tasks
@@ -348,10 +348,10 @@ As a **logged-in** user, I want to be able to make and view tasks on lists, so t
     > The Task will be highlighted once selected.
 
 7. **How will a user mark a Task as complete**
-    > TBD, but perhaps there will be a select dropdown beside the task that has options to delete, edit, mark as complete. Then the task can be scratched out, crossed out, or some type of CSS property can be applied to the complete task. Alternatively, the task can be removed and sent to a completed list.
+    > TBD, but perhaps there will be a select dropdown beside the task that has options to delete, edit, mark as complete. Then the task can be scratched out, crossed out, or some type of CSS property can be applied to the completed task. Alternatively, the task can be removed and sent to a completed list.
 
 8. **Will a user be able to add Notes to a Task?**
-    > If implementation is not too difficult yes the user will be able to add notes to each task.
+    > If implementation is not too difficult yes, the user will be able to add notes to each task.
 
 9. **Can a user assign a Due Date to a Task?**
     > Perhaps, but for now the user can just write the text of the due date. Potential later features can have this.
@@ -369,7 +369,7 @@ As a **logged-in** user, I want to be able to make and view tasks on lists, so t
     > Yes, completed tasks will stay on the list but crossed out and be added to a completed task list. Or tasks will just go to a completed task list.
 
 14. **What will happen when a user completes a task?**
-    > Potential css styling of the task completed, crossing it out, putting a line through it, changing the color, etc.
+    > Potential CSS styling of the task completed, crossing it out, putting a line through it, changing the color, etc.
 
 ### Acceptance Criteria ✅ 
 #### Given that I'm a _logged-in_ user:
