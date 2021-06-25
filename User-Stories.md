@@ -53,30 +53,24 @@ As an **unauthorized user**, I want to be able to create an account via a signup
     > The route `/register` will be used for sign up.
 
 ### Acceptance Criteria ✅ 
-
-#### Given that I am a user who has not signed up:
-
-1. **When** I am at the route `/register`,
-
-    **Then** there will be a sign-up form with the fields _First Name_, _Last Name_, _Email Address_, _Password_, and _Confirm Password_.
-
-2. **When** I submit and fill out the form with an email or username that already exists,
-
-    **Then** an error message will display above the form in red that the email and/or username is already in use.
-
-3. **When** I submit and fill out the form with a password that doesn't match the confirm password or that it is shorter than 8 characters and without one lowercase/uppercase alpha character, number, and symbol,
-    
-    **Then** an error message will display above the form in red, stating that the password is incorrect or not matching the confirmed password.
-
-4. **When** I submit and fill out the form with valid fields,
-    
-    **Then** the new user account will be created and the user will be redirected to the users `/` route.
-
-#### Given that I am a user who has just signed up:
-
-1. **When** I refresh the home page,
-
-    **Then** I will still be logged in.
+#### Given that that I am a user who has not signed up: 
+##### Success
+| Scenario: | User enters valid data |
+| --- | :--- |
+| **When** | I am at the route `/register` |
+| **Then** | there will be a sign-up form with the _required_ fields _First Name_, _Last Name_, _Email Address_, _Password_, and _Confirm Password_ |
+| **When** | I submit and fill out the form with valid fields |
+| **Then** | the new user account will be created and the user will be redirected to the users dashboard `/:username` route |
+##### Failure 1
+| Scenario | User enters existing email/username |
+| --- | :--- |
+| **When** | I fill out the form, and then submit with an existing email or username |
+| **Then** | the user will be prompted with an error message stating that the username and/or email is already in use, and the invalid input will be highlighted with css |
+##### Failure 2
+| Scenario | User enters non-matching passwords|
+| --- | :--- |
+| **When** | I submit and fill out the form with a password that doesn't match the confirm password or that it is shorter than 8 characters and without one lowercase/uppercase alpha character, number, and symbol |
+| **Then** | an error message will display above the form in red, stating that the password is incorrect or not matching the confirmed password |
 
 ## Demo User
 
