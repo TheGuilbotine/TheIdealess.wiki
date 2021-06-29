@@ -1,4 +1,4 @@
-![DataBase Schema connections](https://github.com/TheGuilbotine/TheIdealess/blob/main/db-schema.png)
+
 
 
 # Data Schema
@@ -80,6 +80,7 @@ __taskTypeId__ FK Yes references TaskTypes(id)
 **Sequelize Associations**
 belongsTo Lists
 belongsTo TaskTypes
+belongsToMany Tags through TagJoins
 
 
 ## Tags
@@ -87,8 +88,6 @@ belongsTo TaskTypes
 | ----------- | --------- | ------- |
 | id | integer | not null, PK |
 | name | string | not null |
-| value | string | not null |
-| taskId | integer | not null, FK |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 
@@ -99,4 +98,20 @@ __Tags__ PK Yes, Unique Yes
 __taskID__ FK Yes references Tasks(id)
 
 **Sequelize Associations**
-belongsTo Tasks
+belongsToMany Tasks through TagJoins
+
+## TagJoins
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | not null, PK |
+| tagId | integer| not null, FK |
+| taskId | integer | not null, FK |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
+
+**Indexes**
+__Tags__ PK Yes, Unique Yes
+
+**Constraints**
+__taskID__ FK Yes references Tasks(id)
+__tagIs__ FK Yes references Tags(id)
