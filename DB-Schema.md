@@ -1,4 +1,4 @@
-
+![](https://github.com/TheGuilbotine/TheIdealess/blob/main/photos/updated-db-schema.png)
 
 
 # Data Schema
